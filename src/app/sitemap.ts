@@ -1,0 +1,38 @@
+import type { MetadataRoute } from "next";
+import { site } from "@/lib/site";
+import { posts } from "@/content/posts";
+
+const staticRoutes = [
+  "",
+  "/why-china",
+  "/treatments",
+  "/treatments/car-t",
+  "/cost",
+  "/how-it-works",
+  "/hospitals",
+  "/visa-travel",
+  "/medical-tourism",
+  "/about",
+  "/contact",
+  "/faq",
+  "/blog",
+];
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date("2026-12-02T00:00:00Z");
+  const pages = staticRoutes.map((route) => ({
+    url: `${site.domain}${route}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: route === "" ? 1 : 0.7,
+  }));
+
+  const articles = posts.map((p) => ({
+    url: `${site.domain}/blog/${p.slug}`,
+    lastModified: new Date(p.date + "T00:00:00Z"),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...pages, ...articles];
+}

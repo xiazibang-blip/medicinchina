@@ -1,0 +1,84 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { Newsreader, Source_Sans_3 } from "next/font/google";
+import "./globals.css";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { site } from "@/lib/site";
+
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  display: "swap",
+});
+
+const sourceSans = Source_Sans_3({
+  variable: "--font-source-sans",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.domain),
+  title: {
+    default: "SinoHealthBridge — Advanced Medical Care in China",
+    template: "%s · SinoHealthBridge",
+  },
+  description:
+    "SinoHealthBridge helps international patients arrange advanced medical care in China — CAR-T cell therapy, specialist treatment and health check-ups — with transparent pricing, English-speaking support and end-to-end coordination.",
+  openGraph: {
+    title: "SinoHealthBridge — Advanced Medical Care in China",
+    description:
+      "A coordination service for international patients seeking advanced care in China: CAR-T, specialist treatment, check-ups. Transparent costs, English support, end-to-end coordination.",
+    url: site.domain,
+    siteName: site.name,
+    type: "website",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+const orgJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.name,
+  url: site.domain,
+  email: site.email,
+  description:
+    "Coordination and concierge service for international patients seeking advanced medical care in China.",
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: site.email,
+      availableLanguage: ["English"],
+    },
+  ],
+  areaServed: "Worldwide",
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
+  return (
+    <html
+      lang="en"
+      className={`${newsreader.variable} ${sourceSans.variable} h-full antialiased`}
+    >
+      <body className="flex min-h-screen flex-col">
+        <Header />
+        <main className="flex-1">{children}</main>
+        <Footer />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+      </body>
+    </html>
+  );
+}

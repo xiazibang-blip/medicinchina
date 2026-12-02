@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+/* ============================================================
+   SinoHealthBridge — design tokens
+   A cool celadon-white paper, ink-green text, and a deep jade
+   (青瓷) primary, with a cinnabar seal-red used only as a micro
+   accent. Editorial serif for statements, humanist sans for UI.
+   ============================================================ */
+
+@theme {
+  /* palette */
+  --color-paper: #f3f5f1;
+  --color-paper-2: #ecefea;
+  --color-surface: #ffffff;
+  --color-ink: #1b2422;
+  --color-muted: #53625d;
+  --color-faint: #7c8a85;
+  --color-celadon: #1f6b5c;
+  --color-celadon-deep: #154a40;
+  --color-mist: #e3ebe5;
+  --color-line: #d7deda;
+  --color-seal: #b2452e;
+
+  /* type */
+  --font-display: var(--font-newsreader), ui-serif, Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* ---------- base ---------- */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  ::selection {
+    background: var(--color-celadon);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-celadon);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.012em;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* ---------- layout helpers ---------- */
+
+@layer components {
+  .container-p {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .container-p {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  /* a quiet, unhurried vertical rhythm for long pages */
+  .section {
+    padding-block: clamp(4rem, 9vw, 7.5rem);
+  }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1;
+    padding: 0.875rem 1.5rem;
+    border-radius: 7px;
+    text-decoration: none;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease,
+      border-color 160ms ease;
+    cursor: pointer;
+  }
+  .btn-primary {
+    background: var(--color-celadon);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background: var(--color-celadon-deep);
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--color-ink);
+    border: 1px solid var(--color-line);
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-celadon);
+    color: var(--color-celadon-deep);
+  }
+  .btn-paper {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  .btn-paper:hover {
+    background: #ffffff;
+  }
+
+  /* ---------- links (no arrow glyphs; underline is the affordance) ---------- */
+  .link {
+    color: var(--color-celadon-deep);
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    transition: background-size 200ms ease;
+  }
+  .link:hover {
+    background-size: 100% 2px;
+  }
+
+  /* ---------- prose (article / long-form body) ---------- */
+  .prose {
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: var(--color-ink);
+    max-width: 42rem;
+  }
+  .prose > * + * {
+    margin-top: 1.25em;
+  }
+  .prose h2 {
+    font-size: 1.6rem;
+    margin-top: 2.2em;
+  }
+  .prose h3 {
+    font-size: 1.25rem;
+    margin-top: 1.8em;
+  }
+  .prose p {
+    color: var(--color-ink);
+  }
+  .prose strong {
+    font-weight: 600;
+  }
+  .prose a {
+    color: var(--color-celadon-deep);
+    text-decoration: underline;
+    text-decoration-color: var(--color-mist);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .prose a:hover {
+    text-decoration-color: var(--color-celadon);
+  }
+  .prose ul,
+  .prose ol {
+    padding-left: 1.4rem;
+    display: grid;
+    gap: 0.5em;
+  }
+  .prose ul {
+    list-style: none;
+  }
+  .prose ul > li {
+    position: relative;
+    padding-left: 1.1rem;
+  }
+  .prose ul > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 9999px;
+    background: var(--color-celadon);
+  }
+  .prose ol {
+    list-style: decimal;
+  }
+  .prose ol > li::marker {
+    color: var(--color-celadon);
+    font-weight: 600;
+  }
+  .prose blockquote {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.3rem;
+    line-height: 1.45;
+    color: var(--color-celadon-deep);
+    border-left: 2px solid var(--color-celadon);
+    padding-left: 1.5rem;
+    margin-block: 2em;
+  }
+  .prose blockquote p {
+    color: inherit;
+  }
+  .prose hr {
+    border: 0;
+    border-top: 1px solid var(--color-line);
+    margin-block: 2.5em;
+  }
+
+  /* ---------- comparison tables ---------- */
+  .tbl-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--color-line);
+    border-radius: 8px;
+    background: var(--color-surface);
+  }
+  .tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    min-width: 560px;
+  }
+  .tbl thead th {
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-muted);
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+    padding: 0.85rem 1.1rem;
+    border-bottom: 1px solid var(--color-line);
+    background: var(--color-paper-2);
+  }
+  .tbl tbody td {
+    padding: 0.85rem 1.1rem;
+    border-bottom: 1px solid var(--color-line);
+    vertical-align: top;
+  }
+  .tbl tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .tbl tbody tr:hover {
+    background: var(--color-paper-2);
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .tbl .hl {
+    background: var(--color-mist);
+  }
+  .hl-cell {
+    font-weight: 600;
+    color: var(--color-celadon-deep);
+  }
+
+  /* ---------- callout ---------- */
+  .note {
+    border: 1px solid var(--color-line);
+    border-left: 3px solid var(--color-celadon);
+    background: var(--color-surface);
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    font-size: 0.95rem;
+    color: var(--color-muted);
+  }
+  .note strong {
+    color: var(--color-ink);
+  }
+}
