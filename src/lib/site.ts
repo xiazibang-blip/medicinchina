@@ -8,8 +8,8 @@ export const site = {
   tagline: "Advanced medical care in China, made clear.",
   domain: "https://medicinchina.com",
 
-  // Google Analytics 4 measurement ID (e.g. "G-XXXXXXXXXX") — fill to enable tracking
-  gaId: "",
+  // Google Analytics 4 measurement ID
+  gaId: "G-RS2HMZFML0",
 
   // Contact
   whatsapp: "+86 178 0018 9850", // international format; waLink strips to digits
