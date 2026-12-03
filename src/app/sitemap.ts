@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
-import { posts } from "@/content/posts";
+import { getPosts } from "@/lib/posts";
 
 export const dynamic = "force-static";
 
@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1 : 0.7,
   }));
 
-  const articles = posts.map((p) => ({
+  const articles = getPosts().map((p) => ({
     url: `${site.domain}/blog/${p.slug}`,
     lastModified: new Date(p.date + "T00:00:00Z"),
     changeFrequency: "monthly" as const,

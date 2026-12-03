@@ -243,6 +243,25 @@
     border-top: 1px solid var(--color-line);
     margin-block: 2.5em;
   }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin-block: 1.5em;
+  }
+  .prose th {
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-muted);
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .prose td {
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid var(--color-line);
+    vertical-align: top;
+    font-variant-numeric: tabular-nums;
+  }
 
   /* ---------- comparison tables ---------- */
   .tbl-wrap {

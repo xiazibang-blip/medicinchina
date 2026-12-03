@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Consult } from "@/components/Consult";
-import { posts, formatDate } from "@/content/posts";
+import { getPosts, formatDate } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Library",
@@ -10,6 +10,8 @@ export const metadata: Metadata = {
 };
 
 export default function Blog() {
+  const posts = getPosts();
+
   return (
     <>
       <section className="border-b border-line">
@@ -36,7 +38,10 @@ export default function Blog() {
                   </span>
                 </div>
                 <h2 className="mt-2 text-2xl">
-                  <Link href={`/blog/${p.slug}`} className="text-ink transition-colors hover:text-celadon-deep">
+                  <Link
+                    href={`/blog/${p.slug}`}
+                    className="text-ink transition-colors hover:text-celadon-deep"
+                  >
                     {p.title}
                   </Link>
                 </h2>

@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Consult } from "@/components/Consult";
-import { posts, getPost, formatDate } from "@/content/posts";
+import { getPost, getAllSlugs, formatDate } from "@/lib/posts";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
-  return posts.map((p) => ({ slug: p.slug }));
+  return getAllSlugs().map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -39,7 +39,6 @@ export default async function PostPage({
   const post = getPost(slug);
   if (!post) notFound();
 
-  const Body = post.Body;
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -56,10 +55,7 @@ export default async function PostPage({
       <article>
         <header className="border-b border-line">
           <div className="container-p max-w-3xl py-16 lg:py-20">
-            <Link
-              href="/blog"
-              className="link text-[0.9rem] font-medium"
-            >
+            <Link href="/blog" className="link text-[0.9rem] font-medium">
               Library
             </Link>
             <div className="mt-4 flex items-baseline justify-between gap-4">
@@ -81,7 +77,10 @@ export default async function PostPage({
 
         <div className="section">
           <div className="container-p max-w-3xl">
-            <Body />
+            <div
+              className="prose"
+              dangerouslySetInnerHTML={{ __html: post.html }}
+            />
           </div>
         </div>
       </article>
