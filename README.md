@@ -1,4 +1,4 @@
-# SinoHealthBridge
+# MedicInChina
 
 A coordination & concierge service site for international patients seeking
 advanced medical care in China. Built with **Next.js 16 (App Router) +
@@ -35,7 +35,7 @@ All contact details and the domain live in **`src/lib/site.ts`**:
 - `whatsapp` — full international number, digits only (e.g. `+8613800000000`)
 - `email` — real inbox (only works once email is set up on your domain)
 - `wechat`, `telegram` — your real IDs
-- `domain` — currently `https://sinohealthbridge.com` (matches the domain you register)
+- `domain` — currently `https://medicinchina.com` (matches the domain you register)
 - `company` — the legal operator name (used on legal pages)
 
 ## Add a blog post

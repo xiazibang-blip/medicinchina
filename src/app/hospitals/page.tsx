@@ -4,7 +4,7 @@ import { Consult } from "@/components/Consult";
 export const metadata: Metadata = {
   title: "Hospitals in China",
   description:
-    "The kinds of hospitals SinoHealthBridge works with in China: top-ranked public hospitals with international departments, and accredited private hospitals.",
+    "The kinds of hospitals MedicInChina works with in China: top-ranked public hospitals with international departments, and accredited private hospitals.",
 };
 
 const groups = [

@@ -5,7 +5,7 @@ import { Consult } from "@/components/Consult";
 export const metadata: Metadata = {
   title: "Treatments we arrange in China",
   description:
-    "The treatments SinoHealthBridge coordinates in China: CAR-T cell therapy, IVF, health check-ups, TCM, orthopedics, cardiac surgery, proton and heavy-ion therapy.",
+    "The treatments MedicInChina coordinates in China: CAR-T cell therapy, IVF, health check-ups, TCM, orthopedics, cardiac surgery, proton and heavy-ion therapy.",
 };
 
 const areas = [

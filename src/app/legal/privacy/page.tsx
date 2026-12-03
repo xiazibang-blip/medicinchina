@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
-  description: "How SinoHealthBridge handles your personal and medical information.",
+  description: "How MedicInChina handles your personal and medical information.",
 };
 
 export default function Privacy() {

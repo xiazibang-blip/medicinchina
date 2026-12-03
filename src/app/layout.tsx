@@ -22,13 +22,13 @@ const sourceSans = Source_Sans_3({
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: "SinoHealthBridge — Advanced Medical Care in China",
-    template: "%s · SinoHealthBridge",
+    default: "MedicInChina — Advanced Medical Care in China",
+    template: "%s · MedicInChina",
   },
   description:
-    "SinoHealthBridge helps international patients arrange advanced medical care in China — CAR-T cell therapy, specialist treatment and health check-ups — with transparent pricing, English-speaking support and end-to-end coordination.",
+    "MedicInChina helps international patients arrange advanced medical care in China — CAR-T cell therapy, specialist treatment and health check-ups — with transparent pricing, English-speaking support and end-to-end coordination.",
   openGraph: {
-    title: "SinoHealthBridge — Advanced Medical Care in China",
+    title: "MedicInChina — Advanced Medical Care in China",
     description:
       "A coordination service for international patients seeking advanced care in China: CAR-T, specialist treatment, check-ups. Transparent costs, English support, end-to-end coordination.",
     url: site.domain,

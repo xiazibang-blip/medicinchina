@@ -4,7 +4,7 @@ import { Consult } from "@/components/Consult";
 export const metadata: Metadata = {
   title: "About us",
   description:
-    "SinoHealthBridge is a coordination and concierge service for international patients seeking advanced medical care in China.",
+    "MedicInChina is a coordination and concierge service for international patients seeking advanced medical care in China.",
 };
 
 const values = [
@@ -33,7 +33,7 @@ export default function About() {
         <div className="container-p max-w-3xl py-16 lg:py-20">
           <h1 className="text-4xl leading-tight sm:text-5xl">About us</h1>
           <p className="mt-5 text-[1.15rem] leading-relaxed text-muted">
-            SinoHealthBridge exists to make one hard thing simple: getting
+            MedicInChina exists to make one hard thing simple: getting
             advanced medical care in China when it is genuinely the best choice
             for you.
           </p>

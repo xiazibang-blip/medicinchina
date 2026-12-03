@@ -37,7 +37,7 @@ export function Header() {
         <div className="hidden lg:block">
           <a
             className="btn btn-primary"
-            href={waLink("Hello SinoHealthBridge — I'd like a free consultation.")}
+            href={waLink("Hello MedicInChina — I'd like a free consultation.")}
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -78,7 +78,7 @@ export function Header() {
             ))}
             <a
               className="btn btn-primary mt-3 justify-start"
-              href={waLink("Hello SinoHealthBridge — I'd like a free consultation.")}
+              href={waLink("Hello MedicInChina — I'd like a free consultation.")}
               target="_blank"
               rel="noopener noreferrer"
             >

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms of service",
-  description: "Terms of service for SinoHealthBridge.",
+  description: "Terms of service for MedicInChina.",
 };
 
 export default function Terms() {
@@ -13,7 +13,7 @@ export default function Terms() {
         <div className="prose mt-6">
           <h2>What we do</h2>
           <p>
-            SinoHealthBridge provides coordination and concierge services to
+            MedicInChina provides coordination and concierge services to
             help you arrange medical care in China: hospital and specialist
             matching, translation, visa and travel support, and in-country
             assistance. We are not a medical provider.
@@ -40,7 +40,7 @@ export default function Terms() {
           </ul>
           <h2>Limitation of liability</h2>
           <p>
-            To the extent permitted by law, SinoHealthBridge is not liable for
+            To the extent permitted by law, MedicInChina is not liable for
             the acts or omissions of hospitals, physicians or other third-party
             providers, or for any medical outcome.
           </p>

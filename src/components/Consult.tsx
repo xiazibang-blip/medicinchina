@@ -27,7 +27,7 @@ export function Consult({
           <div className="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
             <a
               className="btn btn-paper"
-              href={waLink("Hello SinoHealthBridge — I'd like a free consultation.")}
+              href={waLink("Hello MedicInChina — I'd like a free consultation.")}
               target="_blank"
               rel="noopener noreferrer"
             >

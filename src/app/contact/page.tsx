@@ -5,7 +5,7 @@ import { site, waLink } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact SinoHealthBridge on WhatsApp, by email, WeChat or Telegram for a free first consultation about medical care in China.",
+    "Contact MedicInChina on WhatsApp, email or WeChat for a free first consultation about medical care in China.",
 };
 
 export default function Contact() {
@@ -13,7 +13,7 @@ export default function Contact() {
     {
       name: "WhatsApp",
       value: site.whatsapp,
-      href: waLink("Hello SinoHealthBridge — I'd like a free consultation."),
+      href: waLink("Hello MedicInChina — I'd like a free consultation."),
       hint: "Fastest — we reply within one business day.",
     },
     {

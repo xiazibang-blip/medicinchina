@@ -24,7 +24,7 @@ export function Footer() {
             <div className="mt-5 flex flex-col gap-2">
               <a
                 className="link w-fit"
-                href={waLink("Hello SinoHealthBridge.")}
+                href={waLink("Hello MedicInChina.")}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -99,7 +99,7 @@ export function Footer() {
 
         <div className="mt-12 border-t border-line pt-6">
           <p className="text-[0.85rem] leading-relaxed text-faint">
-            SinoHealthBridge is a coordination and concierge service, not a
+            MedicInChina is a coordination and concierge service, not a
             medical provider. We do not diagnose, treat, or prescribe.
             Hospitals and licensed physicians make all clinical decisions.
           </p>

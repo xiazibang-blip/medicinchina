@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { posts } from "@/content/posts";
 
+export const dynamic = "force-static";
+
 const staticRoutes = [
   "",
   "/why-china",

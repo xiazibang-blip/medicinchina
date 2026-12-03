@@ -13,7 +13,7 @@ export default function Home() {
               Advanced medicine in China, coordinated end to end.
             </h1>
             <p className="mt-6 max-w-xl text-[1.13rem] leading-relaxed text-muted">
-              SinoHealthBridge arranges hospital matching, written cost
+              MedicInChina arranges hospital matching, written cost
               estimates, visas, translation and care on the ground for
               international patients — so you can focus on getting better, not
               the logistics.
@@ -21,7 +21,7 @@ export default function Home() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 className="btn btn-primary"
-                href={waLink("Hello SinoHealthBridge — I'd like a free consultation.")}
+                href={waLink("Hello MedicInChina — I'd like a free consultation.")}
                 target="_blank"
                 rel="noopener noreferrer"
               >

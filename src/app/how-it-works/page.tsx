@@ -5,7 +5,7 @@ import { Consult } from "@/components/Consult";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "How SinoHealthBridge coordinates your treatment in China, step by step — from the free first conversation to follow-up after you return home.",
+    "How MedicInChina coordinates your treatment in China, step by step — from the free first conversation to follow-up after you return home.",
 };
 
 const steps = [

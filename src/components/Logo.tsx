@@ -32,13 +32,13 @@ export function Logo({ className = "" }: { className?: string }) {
     <Link
       href="/"
       className={`group inline-flex items-center gap-2.5 ${className}`}
-      aria-label="SinoHealthBridge — home"
+      aria-label="MedicInChina — home"
     >
       <span className="text-celadon transition-colors group-hover:text-celadon-deep">
         <BridgeMark className="h-7 w-auto" />
       </span>
       <span className="font-display text-[1.18rem] font-semibold tracking-tight text-ink">
-        SinoHealth<span className="text-celadon">Bridge</span>
+        MedicIn<span className="text-celadon">China</span>
       </span>
     </Link>
   );

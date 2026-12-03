@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Disclaimer",
-  description: "Medical and service disclaimer for SinoHealthBridge.",
+  description: "Medical and service disclaimer for MedicInChina.",
 };
 
 export default function Disclaimer() {
@@ -12,7 +12,7 @@ export default function Disclaimer() {
         <h1 className="text-4xl">Disclaimer</h1>
         <div className="prose mt-6">
           <p>
-            SinoHealthBridge is a coordination and concierge service for
+            MedicInChina is a coordination and concierge service for
             international patients. We are not a hospital, clinic or medical
             provider, and we do not provide medical advice, diagnosis or
             treatment.

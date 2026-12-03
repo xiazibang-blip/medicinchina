@@ -4,16 +4,16 @@
 // ============================================================
 
 export const site = {
-  name: "SinoHealthBridge",
-  tagline: "Your bridge to China's advanced medicine.",
-  domain: "https://sinohealthbridge.com",
+  name: "MedicInChina",
+  tagline: "Advanced medical care in China, made clear.",
+  domain: "https://medicinchina.com",
 
   // Contact
   whatsapp: "+86 178 0018 9850", // international format; waLink strips to digits
   email: "xiazibang@gmail.com",
   wechat: "17800189850", // WeChat ID shown to patients
   hours: "Mon–Sat, 9:00–18:00 (Beijing time, UTC+8)",
-  company: "SinoHealthBridge", // legal operator name — update when brand/domain changes
+  company: "MedicInChina", // legal operator name — update when brand/domain changes
 } as const;
 
 // WhatsApp deep link with a pre-filled message (no attribution params —
