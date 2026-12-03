@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local publishing queue + logs
+/_queue/
+/logs/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
