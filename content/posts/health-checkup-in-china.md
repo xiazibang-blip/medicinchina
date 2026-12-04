@@ -13,7 +13,7 @@ An executive screening typically bundles bloodwork, imaging (often including MRI
 
 ## What it costs
 
-The medical portion varies by hospital and package, and is paid directly to the hospital. Our coordination fee for a check-up package is $500–670, covering hospital matching, booking, translation and a bilingual companion. By comparison, a single MRI alone can cost $500–3,000 in the U.S.; in China it is around $70.
+The medical portion varies by hospital and package, and is paid directly to the hospital. Our coordination fee is transparent and agreed in advance, covering hospital matching, booking, translation and a bilingual companion. By comparison, a single MRI alone can cost $500–3,000 in the U.S.; in China it is around $70.
 
 ## Who it suits
 

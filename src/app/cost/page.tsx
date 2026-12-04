@@ -131,34 +131,6 @@ export default function Cost() {
             </div>
           </div>
 
-          {/* Regional value */}
-          <div>
-            <h2 className="text-3xl">Who comes to China, and why</h2>
-            <div className="mt-6 grid gap-5 sm:grid-cols-3">
-              <div className="border-l-2 border-celadon pl-4">
-                <h3 className="text-lg">Russia &amp; the CIS</h3>
-                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
-                  Advanced oncology — CAR-T and proton therapy — that is limited
-                  at home, with short, easy travel from Russia.
-                </p>
-              </div>
-              <div className="border-l-2 border-celadon pl-4">
-                <h3 className="text-lg">Middle East</h3>
-                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
-                  Access to CAR-T, cell therapy and new drugs at Boao Lecheng
-                  that are not available at home, with premium service standards.
-                </p>
-              </div>
-              <div className="border-l-2 border-celadon pl-4">
-                <h3 className="text-lg">Southeast Asia</h3>
-                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
-                  Short flights, lower cost, and advanced treatment — CAR-T and
-                  complex surgery — not available in most of the region.
-                </p>
-              </div>
-            </div>
-          </div>
-
           {/* Medicine prices */}
           <div>
             <h2 className="text-3xl">Medicine prices</h2>
@@ -209,38 +181,12 @@ export default function Cost() {
           <div>
             <h2 className="text-3xl">Our coordination fee</h2>
             <p className="mt-3 max-w-2xl text-[1rem] leading-relaxed text-muted">
-              Transparent, paid separately from the hospital, and refundable if
-              we cannot secure your admission.
+              A transparent coordination fee, agreed in writing before you
+              commit — separate from the hospital&apos;s fees, which you pay
+              directly. We never mark up medical bills. The fee depends on your
+              case, and we quote it after we understand what you need.
             </p>
-            <div className="tbl-wrap mt-6">
-              <table className="tbl">
-                <thead>
-                  <tr>
-                    <th>Service</th>
-                    <th>Fee</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Health check-up package</td>
-                    <td className="num">$500–670</td>
-                  </tr>
-                  <tr>
-                    <td>Single specialist consultation</td>
-                    <td className="num">$670</td>
-                  </tr>
-                  <tr>
-                    <td>Complex case (oncology, CAR-T)</td>
-                    <td className="num">$1,200–2,000</td>
-                  </tr>
-                  <tr>
-                    <td>English companion (optional)</td>
-                    <td className="num">$150–300 / day</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="mt-4 text-[0.9rem] leading-relaxed text-faint">
+            <p className="mt-3 max-w-2xl text-[0.95rem] leading-relaxed text-faint">
               Hotel, airport transfers and touring are extra — or bundled into a
               medical-plus-travel package.{" "}
               <Link className="link" href="/how-it-works">
