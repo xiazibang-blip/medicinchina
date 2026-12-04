@@ -112,6 +112,56 @@ export const specialties: Specialty[] = [
       "shanghai-ninth-hospital",
     ],
   },
+  {
+    slug: "respiratory-lung",
+    name: "Best respiratory & lung disease hospitals in China",
+    description:
+      "For lung cancer, thoracic surgery and respiratory disease, China's specialized chest hospitals offer high volume and advanced care.",
+    hospitalSlugs: [
+      "shanghai-chest-hospital",
+      "zhongshan-hospital",
+    ],
+  },
+  {
+    slug: "dermatology",
+    name: "Best dermatology hospitals in China",
+    description:
+      "China's leading dermatology centers treat complex skin disease at high volume.",
+    hospitalSlugs: [
+      "huashan-hospital",
+    ],
+  },
+  {
+    slug: "plastic-surgery",
+    name: "Best plastic & reconstructive surgery hospitals in China",
+    description:
+      "For plastic, reconstructive and craniofacial surgery, China's specialized centers are world-renowned.",
+    hospitalSlugs: [
+      "shanghai-ninth-hospital",
+      "xijing-hospital",
+    ],
+  },
+  {
+    slug: "urology",
+    name: "Best urology hospitals in China",
+    description:
+      "For urological conditions and surgery, these are China's leading urology centers.",
+    hospitalSlugs: [
+      "renji-hospital",
+      "peking-union-medical-college-hospital",
+    ],
+  },
+  {
+    slug: "gastroenterology",
+    name: "Best gastroenterology & digestive hospitals in China",
+    description:
+      "For digestive, liver and hepatobiliary disease, China's gastroenterology centers offer deep specialty experience.",
+    hospitalSlugs: [
+      "xijing-hospital",
+      "renji-hospital",
+      "zhejiang-first-hospital",
+    ],
+  },
 ];
 
 export function getSpecialty(slug: string): Specialty | undefined {
