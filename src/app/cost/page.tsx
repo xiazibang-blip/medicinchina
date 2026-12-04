@@ -94,8 +94,68 @@ export default function Cost() {
                     <td className="num">$600</td>
                     <td className="num">$2.5K</td>
                   </tr>
+                  <tr>
+                    <td>Coronary angioplasty + stent</td>
+                    <td className="num hl-cell">$5–8K</td>
+                    <td className="num">$28–35K</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                  </tr>
+                  <tr>
+                    <td>Gallbladder removal</td>
+                    <td className="num hl-cell">Under $2K</td>
+                    <td className="num">~$10K</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                  </tr>
+                  <tr>
+                    <td>Gastric sleeve (bariatric)</td>
+                    <td className="num hl-cell">$8–10K</td>
+                    <td className="num">$15–25K</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                  </tr>
+                  <tr>
+                    <td>Full health check-up</td>
+                    <td className="num hl-cell">$500–1,000</td>
+                    <td className="num">$3–10K</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                    <td className="num">—</td>
+                  </tr>
                 </tbody>
               </table>
+            </div>
+          </div>
+
+          {/* Regional value */}
+          <div>
+            <h2 className="text-3xl">Who comes to China, and why</h2>
+            <div className="mt-6 grid gap-5 sm:grid-cols-3">
+              <div className="border-l-2 border-celadon pl-4">
+                <h3 className="text-lg">Russia &amp; the CIS</h3>
+                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
+                  Advanced oncology — CAR-T and proton therapy — that is limited
+                  at home, with short, easy travel from Russia.
+                </p>
+              </div>
+              <div className="border-l-2 border-celadon pl-4">
+                <h3 className="text-lg">Middle East</h3>
+                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
+                  Access to CAR-T, cell therapy and new drugs at Boao Lecheng
+                  that are not available at home, with premium service standards.
+                </p>
+              </div>
+              <div className="border-l-2 border-celadon pl-4">
+                <h3 className="text-lg">Southeast Asia</h3>
+                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
+                  Short flights, lower cost, and advanced treatment — CAR-T and
+                  complex surgery — not available in most of the region.
+                </p>
+              </div>
             </div>
           </div>
 
