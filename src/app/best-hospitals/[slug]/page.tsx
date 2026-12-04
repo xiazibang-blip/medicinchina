@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Consult } from "@/components/Consult";
 import { specialties, getSpecialty } from "@/lib/specialties";
-import { getHospital } from "@/lib/hospitals";
+import { getHospital, type Hospital } from "@/lib/hospitals";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -38,7 +38,9 @@ export default async function SpecialtyPage({
   const { slug } = await params;
   const s = getSpecialty(slug);
   if (!s) notFound();
-  const hs = s.hospitalSlugs.map(getHospital).filter(Boolean);
+  const hs = s.hospitalSlugs
+    .map(getHospital)
+    .filter((h): h is Hospital => h !== undefined);
 
   return (
     <>
