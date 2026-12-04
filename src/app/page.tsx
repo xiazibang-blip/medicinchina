@@ -14,8 +14,20 @@ export default function Home() {
   return (
     <>
       {/* ============ Hero ============ */}
-      <section className="border-b border-line">
-        <div className="container-p grid gap-12 py-16 lg:grid-cols-[1.25fr_1fr] lg:py-24">
+      <section className="relative overflow-hidden border-b border-line">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover"
+        >
+          <source src="/videos/hero-bridge.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-r from-paper via-paper/80 to-paper/35" />
+        <div className="relative container-p grid gap-12 py-16 lg:grid-cols-[1.25fr_1fr] lg:py-24">
           <div className="max-w-2xl">
             <h1 className="text-[2.6rem] leading-[1.05] sm:text-6xl">
               Advanced medicine in China, coordinated end to end.
@@ -43,7 +55,7 @@ export default function Home() {
 
           {/* Cost anchor — one honest, concrete comparison */}
           <div className="self-center">
-            <div className="border border-line bg-surface p-6 sm:p-7">
+            <div className="border border-line bg-surface/90 backdrop-blur-sm p-6 sm:p-7">
               <p className="text-[0.82rem] font-semibold text-faint">
                 Indicative list prices
               </p>
