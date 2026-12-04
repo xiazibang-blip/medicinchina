@@ -46,19 +46,19 @@ export default function Home() {
             <div className="overflow-hidden rounded-lg border border-line bg-surface shadow-sm">
               <video
                 controls
-                poster="/videos/preview.jpg"
+                poster="/videos/promo-poster.jpg"
                 preload="metadata"
                 className="aspect-video w-full object-cover"
               >
-                <source src="/videos/hero-bridge.mp4" type="video/mp4" />
+                <source src="/videos/hero-promo.mp4" type="video/mp4" />
               </video>
               <div className="border-t border-line px-5 py-4">
                 <p className="text-[0.95rem] font-medium text-ink">
-                  See how MedicInChina works
+                  Watch: how MedicInChina works
                 </p>
                 <p className="mt-1 text-[0.85rem] leading-relaxed text-muted">
-                  From your first question to recovery — a short look at the
-                  journey.
+                  A 90-second introduction to the journey — from your first
+                  question to recovery.
                 </p>
               </div>
             </div>
