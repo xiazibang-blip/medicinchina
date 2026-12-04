@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { getPosts } from "@/lib/posts";
+import { hospitals } from "@/lib/hospitals";
 
 export const dynamic = "force-static";
 
@@ -36,5 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...pages, ...articles];
+  const hospitalPages = hospitals.map((h) => ({
+    url: `${site.domain}/hospitals/${h.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...pages, ...articles, ...hospitalPages];
 }

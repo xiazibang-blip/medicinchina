@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Consult } from "@/components/Consult";
+import { hospitals } from "@/lib/hospitals";
 
 export const metadata: Metadata = {
   title: "Hospitals in China",
@@ -7,41 +9,19 @@ export const metadata: Metadata = {
     "The kinds of hospitals MedicInChina works with in China: top-ranked public hospitals with international departments, and accredited private hospitals.",
 };
 
-const groups = [
-  {
-    label: "Comprehensive, top-ranked",
-    items: [
-      ["Peking Union Medical College Hospital (北京协和医院)", "Beijing — China’s most renowned general hospital."],
-      ["West China Hospital, Sichuan University (华西医院)", "Chengdu — among the highest patient volumes in the world."],
-      ["Ruijin Hospital (瑞金医院)", "Shanghai — strong in hematology and cellular therapy."],
-      ["Zhongshan Hospital, Fudan University (中山医院)", "Shanghai — leading general and surgical care."],
-    ],
-  },
-  {
-    label: "Cancer",
-    items: [
-      ["Cancer Hospital, CAMS (中国医学科学院肿瘤医院)", "Beijing — a national cancer center."],
-      ["Sun Yat-sen University Cancer Center (中山大学肿瘤防治中心)", "Guangzhou — leading oncology and trials."],
-      ["Beijing Cancer Hospital (北京大学肿瘤医院)", "Beijing — comprehensive cancer care."],
-    ],
-  },
-  {
-    label: "Specialty",
-    items: [
-      ["Fuwai Hospital (阜外医院)", "Beijing — cardiovascular surgery and cardiology."],
-      ["Tiantan Hospital (天坛医院)", "Beijing — neurology and neurosurgery."],
-    ],
-  },
-  {
-    label: "International & private",
-    items: [
-      ["Jiahui International Hospital (上海嘉会国际医院)", "Shanghai — JCI-accredited, built for international patients."],
-      ["Boao Lecheng International Medical Tourism Pilot Zone", "Hainan — early access to new drugs and devices."],
-    ],
-  },
+const order = [
+  "Comprehensive",
+  "Cancer",
+  "Specialty",
+  "International & private",
 ];
 
 export default function Hospitals() {
+  const grouped = order.map((cat) => ({
+    cat,
+    items: hospitals.filter((h) => h.category === cat),
+  }));
+
   return (
     <>
       <section className="border-b border-line">
@@ -49,7 +29,7 @@ export default function Hospitals() {
           <h1 className="text-4xl leading-tight sm:text-5xl">Hospitals</h1>
           <p className="mt-5 text-[1.15rem] leading-relaxed text-muted">
             These are examples of the standard of hospital we coordinate with —
-            China’s highest-ranked public hospitals and accredited private
+            China&apos;s highest-ranked public hospitals and accredited private
             centers, many with dedicated international departments.
           </p>
         </div>
@@ -58,17 +38,26 @@ export default function Hospitals() {
       <section className="section">
         <div className="container-p max-w-3xl">
           <div className="grid gap-12">
-            {groups.map((g) => (
-              <div key={g.label}>
-                <h2 className="text-xl">{g.label}</h2>
+            {grouped.map((g) => (
+              <div key={g.cat}>
+                <h2 className="text-xl">{g.cat}</h2>
                 <ul className="mt-4 grid gap-px overflow-hidden rounded-lg border border-line bg-line">
-                  {g.items.map(([name, note]) => (
-                    <li
-                      key={name}
-                      className="bg-surface px-5 py-4"
-                    >
-                      <div className="font-medium text-ink">{name}</div>
-                      <div className="mt-0.5 text-[0.92rem] text-muted">{note}</div>
+                  {g.items.map((h) => (
+                    <li key={h.slug} className="bg-surface">
+                      <Link
+                        href={`/hospitals/${h.slug}`}
+                        className="block px-5 py-4 transition-colors hover:bg-paper-2"
+                      >
+                        <div className="font-medium text-ink">
+                          {h.name}
+                          <span className="ml-2 text-[0.85rem] text-faint">
+                            {h.nameZh}
+                          </span>
+                        </div>
+                        <div className="mt-0.5 text-[0.92rem] text-muted">
+                          {h.city} — {h.tagline}
+                        </div>
+                      </Link>
                     </li>
                   ))}
                 </ul>
