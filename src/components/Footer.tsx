@@ -46,6 +46,7 @@ export function Footer() {
                 { href: "/cost", label: "Cost comparison" },
                 { href: "/how-it-works", label: "How it works" },
                 { href: "/hospitals", label: "Hospitals" },
+                { href: "/best-hospitals", label: "Best by specialty" },
                 { href: "/visa-travel", label: "Visa & travel" },
                 { href: "/faq", label: "FAQ" },
               ].map((l) => (

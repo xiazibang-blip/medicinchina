@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { getPosts } from "@/lib/posts";
 import { hospitals } from "@/lib/hospitals";
+import { specialties } from "@/lib/specialties";
 
 export const dynamic = "force-static";
 
@@ -13,6 +14,7 @@ const staticRoutes = [
   "/cost",
   "/how-it-works",
   "/hospitals",
+  "/best-hospitals",
   "/visa-travel",
   "/medical-tourism",
   "/about",
@@ -44,5 +46,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...pages, ...articles, ...hospitalPages];
+  const specialtyPages = specialties.map((s) => ({
+    url: `${site.domain}/best-hospitals/${s.slug}/`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...pages, ...articles, ...hospitalPages, ...specialtyPages];
 }
