@@ -11,7 +11,7 @@ IVF is one of the most common reasons international patients consider China. The
 
 A standard IVF cycle in China runs roughly **$4,000–7,000**. With pre-implantation genetic testing (PGT-A), expect **$10,000–16,500**. Compare that with **$15,000–25,000** for a cycle in the United States.
 
-The medical fee is paid directly to the clinic. Our coordination fee is separate and transparent — [see our fees](/cost).
+The medical fee is paid directly to the clinic. Our coordination fee is separate and transparent — [see our fees](/cost/).
 
 ## Eligibility: the rule that matters most
 
@@ -36,4 +36,4 @@ We confirm eligibility for your specific situation up front, before you spend an
 
 ## Next step
 
-If IVF in China is a possibility for you, [tell us your situation](/contact) and we will confirm eligibility and match you to the right clinic before you commit to anything.
+If IVF in China is a possibility for you, [tell us your situation](/contact/) and we will confirm eligibility and match you to the right clinic before you commit to anything.

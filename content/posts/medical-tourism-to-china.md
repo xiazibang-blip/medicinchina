@@ -17,11 +17,11 @@ Three reasons stand out.
 
 ## What it costs
 
-A few comparisons: a hip replacement is roughly $5.5–10K in China against $40–65K in the U.S.; an IVF cycle $4–7K against $15–25K; an MRI around $70 against $500–3,000. The reliable number is always a written, itemized quote from the hospital — [see our full cost comparison](/cost).
+A few comparisons: a hip replacement is roughly $5.5–10K in China against $40–65K in the U.S.; an IVF cycle $4–7K against $15–25K; an MRI around $70 against $500–3,000. The reliable number is always a written, itemized quote from the hospital — [see our full cost comparison](/cost/).
 
 ## How to get in
 
-There is no single "medical visa," but several routes work. Hainan's visa-free policy explicitly lists medical treatment and covers 61 countries, including the U.S. The S2 visa allows up to 180 days for longer treatment. We confirm the right route for your case — [read the visa guide](/visa-travel).
+There is no single "medical visa," but several routes work. Hainan's visa-free policy explicitly lists medical treatment and covers 61 countries, including the U.S. The S2 visa allows up to 180 days for longer treatment. We confirm the right route for your case — [read the visa guide](/visa-travel/).
 
 ## Doing it safely
 
@@ -32,4 +32,4 @@ There is no single "medical visa," but several routes work. Hainan's visa-free p
 
 ## Is it right for you?
 
-China is not the answer for every condition, and we will tell you when it is not. That honesty is the point of the first conversation. [Talk to us](/contact) and find out.
+China is not the answer for every condition, and we will tell you when it is not. That honesty is the point of the first conversation. [Talk to us](/contact/) and find out.

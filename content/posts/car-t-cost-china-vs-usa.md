@@ -39,6 +39,6 @@ China has industrialized CAR-T manufacturing and runs among the largest number o
 
 ## Next step
 
-Cost is only one part of the decision. Eligibility matters more: CAR-T is not right for every patient. [Start with a free conversation](/contact) and we will get a specialist to review your records and give you a written estimate.
+Cost is only one part of the decision. Eligibility matters more: CAR-T is not right for every patient. [Start with a free conversation](/contact/) and we will get a specialist to review your records and give you a written estimate.
 
-See our [full cost comparison](/cost) and the [CAR-T guide](/treatments/car-t).
+See our [full cost comparison](/cost/) and the [CAR-T guide](/treatments/car-t/).

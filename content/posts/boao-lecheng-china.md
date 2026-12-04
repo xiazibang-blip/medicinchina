@@ -21,10 +21,10 @@ Availability is specific to each drug and device, and is confirmed case by case.
 
 ## How to access it
 
-Boao sits within Hainan's 30-day visa-free zone, which **explicitly lists medical treatment** as a permitted purpose — one of the easiest entry routes for international patients. [Read the visa guide](/visa-travel).
+Boao sits within Hainan's 30-day visa-free zone, which **explicitly lists medical treatment** as a permitted purpose — one of the easiest entry routes for international patients. [Read the visa guide](/visa-travel/).
 
 Treatment at Boao requires a specialist to confirm you are a suitable candidate for the specific medicine or device.
 
 ## An honest note
 
-Boao is valuable for the right patient — but not every new drug is the right drug. A specialist review decides. [Tell us your diagnosis](/contact) and we will check whether Boao has a relevant option for you.
+Boao is valuable for the right patient — but not every new drug is the right drug. A specialist review decides. [Tell us your diagnosis](/contact/) and we will check whether Boao has a relevant option for you.

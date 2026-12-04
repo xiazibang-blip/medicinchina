@@ -22,8 +22,8 @@ We coordinate TCM as an adjunct to conventional treatment — never in place of 
 
 ## What it costs
 
-TCM consultations and treatments are inexpensive by Western standards. A package can be combined with a health check-up or a longer stay — [see medical plus tourism](/medical-tourism).
+TCM consultations and treatments are inexpensive by Western standards. A package can be combined with a health check-up or a longer stay — [see medical plus tourism](/medical-tourism/).
 
 ## A realistic view
 
-TCM has a place, but we will be honest about what it can and cannot do. [Ask us](/contact) and we will help you access it properly.
+TCM has a place, but we will be honest about what it can and cannot do. [Ask us](/contact/) and we will help you access it properly.

@@ -28,4 +28,4 @@ For longer or repeated treatment, the S2 visa allows up to 180 days. It usually 
 - A 30-day stay can be tight for surgery with recovery. If your treatment is likely to run longer, plan for an S2 visa up front.
 - Entry rules change. Before booking, verify at [en.nia.gov.cn](https://en.nia.gov.cn) or your nearest Chinese embassy.
 
-Not sure which route fits? [Ask us](/contact) — we check your nationality against the current rules before you book anything.
+Not sure which route fits? [Ask us](/contact/) — we check your nationality against the current rules before you book anything.

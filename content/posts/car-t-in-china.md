@@ -33,4 +33,4 @@ CAR-T can cause serious side effects — most commonly cytokine release syndrome
 
 ## The honest question
 
-CAR-T in China can be a strong option for the right patient. It is not the right option for everyone. A specialist review of your records is the only way to know — [start with a free conversation](/contact) and we will help you find out.
+CAR-T in China can be a strong option for the right patient. It is not the right option for everyone. A specialist review of your records is the only way to know — [start with a free conversation](/contact/) and we will help you find out.

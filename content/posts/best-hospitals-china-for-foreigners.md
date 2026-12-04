@@ -13,29 +13,29 @@ China's own ranking system, the Fudan Hospital Rankings, ranks hospitals by spec
 
 ## Comprehensive, top-ranked
 
-- **Peking Union Medical College Hospital** (Beijing) — China's most renowned general hospital.
-- **West China Hospital, Sichuan University** (Chengdu) — among the highest patient volumes in the world.
-- **Ruijin Hospital** (Shanghai) — strong in hematology and cellular therapy.
+- **[Peking Union Medical College Hospital](/hospitals/peking-union-medical-college-hospital/)** (Beijing) — China's most renowned general hospital.
+- **[West China Hospital, Sichuan University](/hospitals/west-china-hospital/)** (Chengdu) — among the highest patient volumes in the world.
+- **[Ruijin Hospital](/hospitals/ruijin-hospital/)** (Shanghai) — strong in hematology and cellular therapy.
 - **Zhongshan Hospital, Fudan University** (Shanghai) — leading general and surgical care.
 
 ## Cancer
 
 - **Cancer Hospital, Chinese Academy of Medical Sciences** (Beijing)
-- **Sun Yat-sen University Cancer Center** (Guangzhou)
+- **[Sun Yat-sen University Cancer Center](/hospitals/sun-yat-sen-cancer-center/)** (Guangzhou)
 - **Beijing Cancer Hospital** (Beijing)
 
 ## Specialty
 
-- **Fuwai Hospital** (Beijing) — cardiovascular surgery.
-- **Tiantan Hospital** (Beijing) — neurology and neurosurgery.
+- **[Fuwai Hospital](/hospitals/fuwai-hospital/)** (Beijing) — cardiovascular surgery.
+- **[Tiantan Hospital](/hospitals/tiantan-hospital/)** (Beijing) — neurology and neurosurgery.
 
 ## International and private
 
-- **Jiahui International Hospital** (Shanghai) — JCI-accredited, built for international patients.
-- **Boao Lecheng Pilot Zone** (Hainan) — early access to new drugs and devices.
+- **[Jiahui International Hospital](/hospitals/jiahui-international-hospital/)** (Shanghai) — JCI-accredited, built for international patients.
+- **[Boao Lecheng Pilot Zone](/hospitals/boao-lecheng-pilot-zone/)** (Hainan) — early access to new drugs and devices.
 
 ## What an "international department" means
 
 Many top public hospitals run dedicated international departments with English-speaking staff, priority scheduling and direct billing for some insurers. This is the environment we coordinate care through.
 
-We do not recommend a hospital until we understand your case. [Tell us what you need](/contact) and we will shortlist for your specific diagnosis. [See how we choose](/hospitals).
+We do not recommend a hospital until we understand your case. [Tell us what you need](/contact/) and we will shortlist for your specific diagnosis. [See how we choose](/hospitals/).

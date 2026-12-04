@@ -17,7 +17,7 @@ A specialist decides which is appropriate after reviewing your case.
 
 ## What it costs
 
-Bariatric surgery in China costs a fraction of Western prices. Some featured programs are quoted from around $8,000 including hospital fees — but always confirm what is included in writing. [See how costs work](/cost).
+Bariatric surgery in China costs a fraction of Western prices. Some featured programs are quoted from around $8,000 including hospital fees — but always confirm what is included in writing. [See how costs work](/cost/).
 
 ## Who it suits
 
@@ -31,4 +31,4 @@ Bariatric surgery is for people with significant excess weight, usually after ot
 
 ## Next step
 
-If you are considering weight-loss surgery, [start with a free conversation](/contact). We will help you understand whether it is right for you — before any commitment.
+If you are considering weight-loss surgery, [start with a free conversation](/contact/). We will help you understand whether it is right for you — before any commitment.

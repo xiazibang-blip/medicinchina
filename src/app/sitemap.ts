@@ -24,21 +24,21 @@ const staticRoutes = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date("2026-12-02T00:00:00Z");
   const pages = staticRoutes.map((route) => ({
-    url: `${site.domain}${route}`,
+    url: `${site.domain}${route === "" ? "" : route + "/"}`,
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: route === "" ? 1 : 0.7,
   }));
 
   const articles = getPosts().map((p) => ({
-    url: `${site.domain}/blog/${p.slug}`,
+    url: `${site.domain}/blog/${p.slug}/`,
     lastModified: new Date(p.date + "T00:00:00Z"),
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));
 
   const hospitalPages = hospitals.map((h) => ({
-    url: `${site.domain}/hospitals/${h.slug}`,
+    url: `${site.domain}/hospitals/${h.slug}/`,
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.6,

@@ -29,4 +29,4 @@ China operates a growing number of proton and heavy-ion centers. Treatment costs
 
 ## Next step
 
-Particle therapy is a specialist decision, not a booking decision. [Send us your diagnosis](/contact) and we will arrange a specialist review and a written plan before you travel. See our [full list of treatments](/treatments).
+Particle therapy is a specialist decision, not a booking decision. [Send us your diagnosis](/contact/) and we will arrange a specialist review and a written plan before you travel. See our [full list of treatments](/treatments/).

@@ -23,4 +23,4 @@ The medical portion varies by hospital and package, and is paid directly to the 
 
 ## A sensible first step
 
-If you are unsure whether China is right for you, a check-up is the lowest-risk way to find out — and it can often be paired with [a short trip](/medical-tourism). [Tell us what you are looking for](/contact) and we will match you to the right package.
+If you are unsure whether China is right for you, a check-up is the lowest-risk way to find out — and it can often be paired with [a short trip](/medical-tourism/). [Tell us what you are looking for](/contact/) and we will match you to the right package.
