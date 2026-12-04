@@ -88,6 +88,25 @@ export default async function HospitalPage({
       </section>
 
       <Consult title={`Get care at ${h.name}`} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Hospital",
+            name: h.name,
+            alternateName: h.nameZh,
+            url: `${site.domain}/hospitals/${h.slug}/`,
+            description: h.about,
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: h.city,
+              addressCountry: "CN",
+            },
+            medicalSpecialty: h.specialties,
+          }),
+        }}
+      />
     </>
   );
 }

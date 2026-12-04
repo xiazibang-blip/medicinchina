@@ -16,6 +16,8 @@ const staticRoutes = [
   "/hospitals",
   "/best-hospitals",
   "/visa-travel",
+  "/insurance",
+  "/editorial-guidelines",
   "/medical-tourism",
   "/about",
   "/contact",

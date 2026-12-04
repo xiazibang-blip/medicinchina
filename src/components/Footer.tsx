@@ -48,6 +48,7 @@ export function Footer() {
                 { href: "/hospitals", label: "Hospitals" },
                 { href: "/best-hospitals", label: "Best by specialty" },
                 { href: "/visa-travel", label: "Visa & travel" },
+                { href: "/insurance", label: "Insurance & payment" },
                 { href: "/faq", label: "FAQ" },
               ].map((l) => (
                 <li key={l.href}>
@@ -82,6 +83,11 @@ export function Footer() {
               <li>
                 <Link className="link text-[0.95rem]" href="/about">
                   About us
+                </Link>
+              </li>
+              <li>
+                <Link className="link text-[0.95rem]" href="/editorial-guidelines">
+                  Editorial guidelines
                 </Link>
               </li>
               <li>
