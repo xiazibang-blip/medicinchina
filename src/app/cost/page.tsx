@@ -177,22 +177,22 @@ export default function Cost() {
                 <tbody>
                   <tr>
                     <td>CAR-T — axicabtagene (奕凯达)</td>
-                    <td className="num hl-cell">~$166K (¥1.20M)</td>
+                    <td className="num hl-cell">~$166K</td>
                     <td className="num">$373K (Yescarta)</td>
                   </tr>
                   <tr>
                     <td>CAR-T — relmacabtagene (倍诺达)</td>
-                    <td className="num hl-cell">~$179K (¥1.29M)</td>
+                    <td className="num hl-cell">~$179K</td>
                     <td className="num">$410K (Breyanzi)</td>
                   </tr>
                   <tr>
                     <td>CAR-T — BCMA (multiple myeloma)</td>
-                    <td className="num hl-cell">~$159K (¥1.15M)</td>
+                    <td className="num hl-cell">~$159K</td>
                     <td className="num">$465K (Carvykti)</td>
                   </tr>
                   <tr>
                     <td>Solid-tumour CAR-T — satri-cel</td>
-                    <td className="num hl-cell">~$146K (¥990K)</td>
+                    <td className="num hl-cell">~$146K</td>
                     <td className="num">No equivalent</td>
                   </tr>
                 </tbody>
@@ -223,15 +223,15 @@ export default function Cost() {
                 <tbody>
                   <tr>
                     <td>Health check-up package</td>
-                    <td className="num">¥3,500–4,800 (~$500–670)</td>
+                    <td className="num">$500–670</td>
                   </tr>
                   <tr>
                     <td>Single specialist consultation</td>
-                    <td className="num">¥4,800 (~$670)</td>
+                    <td className="num">$670</td>
                   </tr>
                   <tr>
                     <td>Complex case (oncology, CAR-T)</td>
-                    <td className="num">¥8,800–13,800 / $1,200–2,000</td>
+                    <td className="num">$1,200–2,000</td>
                   </tr>
                   <tr>
                     <td>English companion (optional)</td>

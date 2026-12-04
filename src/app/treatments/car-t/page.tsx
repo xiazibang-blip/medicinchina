@@ -50,7 +50,7 @@ export default function CarT() {
               </li>
               <li>
                 <strong>A fraction of the cost.</strong> China’s list prices are
-                roughly ¥1–1.3 million (about $140–180K), compared with
+                roughly $140–180K, compared with
                 $373–475K for equivalent products in the United States.
               </li>
               <li>
@@ -77,31 +77,31 @@ export default function CarT() {
                   <td>Axicabtagene (奕凯达)</td>
                   <td>CD19</td>
                   <td>r/r large B-cell lymphoma</td>
-                  <td className="num">~$166K (¥1.20M)</td>
+                  <td className="num">~$166K</td>
                 </tr>
                 <tr>
                   <td>Relmacabtagene (倍诺达)</td>
                   <td>CD19</td>
                   <td>r/r LBCL, FL, MCL</td>
-                  <td className="num">~$179K (¥1.29M)</td>
+                  <td className="num">~$179K</td>
                 </tr>
                 <tr>
                   <td>Equecabtagene (福可苏)</td>
                   <td>BCMA</td>
                   <td>r/r multiple myeloma</td>
-                  <td className="num">~$161K (¥1.166M)</td>
+                  <td className="num">~$161K</td>
                 </tr>
                 <tr>
                   <td>Inaticabtagene (源瑞达)</td>
                   <td>CD19</td>
                   <td>adult r/r B-ALL</td>
-                  <td className="num">~$138K (¥999K)</td>
+                  <td className="num">~$138K</td>
                 </tr>
                 <tr>
                   <td>Zevorcabtagene (赛恺泽)</td>
                   <td>BCMA</td>
                   <td>r/r multiple myeloma</td>
-                  <td className="num">~$159K (¥1.15M)</td>
+                  <td className="num">~$159K</td>
                 </tr>
                 <tr>
                   <td>Ciltacabtagene (卡卫狄)</td>

@@ -137,7 +137,7 @@ export default function WhyChina() {
                   </tr>
                   <tr>
                     <td>Solid-tumour CAR-T (gastric cancer)</td>
-                    <td>Approved — satri-cel, ~¥990K (~$146K)</td>
+                    <td>Approved — satri-cel, ~$146K</td>
                   </tr>
                   <tr>
                     <td>New oncology drugs &amp; devices</td>

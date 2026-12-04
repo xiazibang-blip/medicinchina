@@ -15,11 +15,11 @@ CAR-T is a form of immunotherapy. A patient's own T cells are collected, enginee
 
 - **Seven approved products.** China has approved CAR-T therapies targeting CD19 (for B-cell lymphomas and acute lymphoblastic leukaemia) and BCMA (for multiple myeloma).
 - **Scale.** China runs among the largest number of CAR-T clinical trials in the world, including trials for solid tumours.
-- **Cost.** List prices in China are roughly ¥1–1.3 million (about $140–180K), compared with $373–475K for equivalent products in the United States.
+- **Cost.** List prices in China are roughly $140–180K, compared with $373–475K for equivalent products in the United States.
 
 ## What it costs
 
-A few indicative list prices: axicabtagene (奕凯达) at about ¥1.20M, relmacabtagene (倍诺达) at about ¥1.29M, and BCMA-targeted products for multiple myeloma in the ¥1.15–1.166M range. A solid-tumour CAR-T for gastric cancer (satri-cel) is priced around ¥990K.
+A few indicative list prices: axicabtagene (奕凯达) at about $166K, relmacabtagene (倍诺达) at about $179K, and BCMA-targeted products for multiple myeloma in the $159–161K range. A solid-tumour CAR-T for gastric cancer (satri-cel) is priced around $146K.
 
 Remember that list price is not the final bill. Foreign patients generally self-pay, and the total includes hospital stay, monitoring and possible treatment for side effects. Get an itemized written quote before you commit.
 

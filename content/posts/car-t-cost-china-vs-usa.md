@@ -9,7 +9,7 @@ If you are researching CAR-T cell therapy, the cost difference between China and
 
 ## The headline numbers
 
-China's CAR-T list prices are roughly **¥1–1.3 million (about $140,000–180,000)**. Equivalent products in the United States carry list prices of **$373,000–475,000**.
+China's CAR-T list prices are roughly **$140,000–180,000**. Equivalent products in the United States carry list prices of **$373,000–475,000**.
 
 That is a difference of roughly 60–70% — and it does not account for the additional hospital and monitoring fees that are also lower in China.
 
@@ -17,10 +17,10 @@ That is a difference of roughly 60–70% — and it does not account for the add
 
 | Product (China) | Target | China list price | US equivalent (list) |
 |---|---|---|---|
-| Axicabtagene (奕凯达) | CD19 | ~$166K (¥1.20M) | $373K (Yescarta) |
-| Relmacabtagene (倍诺达) | CD19 | ~$179K (¥1.29M) | $410K (Breyanzi) |
-| Equecabtagene (福可苏) | BCMA | ~$161K (¥1.166M) | $465K (Carvykti) |
-| Inaticabtagene (源瑞达) | CD19 | ~$138K (¥999K) | — |
+| Axicabtagene (奕凯达) | CD19 | ~$166K | $373K (Yescarta) |
+| Relmacabtagene (倍诺达) | CD19 | ~$179K | $410K (Breyanzi) |
+| Equecabtagene (福可苏) | BCMA | ~$161K | $465K (Carvykti) |
+| Inaticabtagene (源瑞达) | CD19 | ~$138K | — |
 
 Prices are list prices, not final bills, and change over time.
 

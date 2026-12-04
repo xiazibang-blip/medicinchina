@@ -22,7 +22,7 @@ We shortlist for your specific diagnosis — not from a fixed list. [See how we 
 
 ## What it costs
 
-Costs vary enormously by diagnosis and therapy. As a reference: CAR-T list prices are roughly ¥1–1.3 million (~$140–180K) versus $373–475K in the U.S. A specialist consultation, imaging and a treatment plan are a small fraction of Western prices.
+Costs vary enormously by diagnosis and therapy. As a reference: CAR-T list prices are roughly $140–180K versus $373–475K in the U.S. A specialist consultation, imaging and a treatment plan are a small fraction of Western prices.
 
 Every case gets a written, itemized quote before you commit. [See the full cost comparison](/cost/).
 
