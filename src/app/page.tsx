@@ -14,20 +14,8 @@ export default function Home() {
   return (
     <>
       {/* ============ Hero ============ */}
-      <section className="relative overflow-hidden border-b border-line">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          aria-hidden="true"
-          className="absolute inset-0 h-full w-full object-cover"
-        >
-          <source src="/videos/hero-bridge.mp4" type="video/mp4" />
-        </video>
-        <div className="absolute inset-0 bg-gradient-to-r from-paper via-paper/80 to-paper/35" />
-        <div className="relative container-p grid gap-12 py-16 lg:grid-cols-[1.25fr_1fr] lg:py-24">
+      <section className="border-b border-line">
+        <div className="container-p grid gap-12 py-16 lg:grid-cols-[1.25fr_1fr] lg:py-24">
           <div className="max-w-2xl">
             <h1 className="text-[2.6rem] leading-[1.05] sm:text-6xl">
               Advanced medicine in China, coordinated end to end.
@@ -53,33 +41,53 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Cost anchor — one honest, concrete comparison */}
+          {/* Video window */}
           <div className="self-center">
-            <div className="border border-line bg-surface/90 backdrop-blur-sm p-6 sm:p-7">
-              <p className="text-[0.82rem] font-semibold text-faint">
-                Indicative list prices
+            <div className="overflow-hidden rounded-lg border border-line bg-surface shadow-sm">
+              <video
+                controls
+                poster="/videos/preview.jpg"
+                preload="metadata"
+                className="aspect-video w-full object-cover"
+              >
+                <source src="/videos/hero-bridge.mp4" type="video/mp4" />
+              </video>
+              <div className="border-t border-line px-5 py-4">
+                <p className="text-[0.95rem] font-medium text-ink">
+                  See how MedicInChina works
+                </p>
+                <p className="mt-1 text-[0.85rem] leading-relaxed text-muted">
+                  From your first question to recovery — a short look at the
+                  journey.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ Cost anchor ============ */}
+      <section className="border-b border-line bg-surface">
+        <div className="container-p grid gap-6 py-10 md:grid-cols-[1.4fr_1fr] md:items-center">
+          <div>
+            <h2 className="text-2xl sm:text-3xl">
+              Advanced treatment, at a fraction of the price
+            </h2>
+            <p className="mt-3 max-w-xl text-[1rem] leading-relaxed text-muted">
+              CAR-T cell therapy — one of China&apos;s strongest offerings — costs
+              a fraction of the U.S. list price.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="border-l-2 border-celadon pl-4">
+              <p className="text-[0.82rem] text-faint">CAR-T, China</p>
+              <p className="num font-display text-3xl text-celadon-deep">
+                $100–150K
               </p>
-              <dl className="mt-4 grid gap-3">
-                <div className="flex items-baseline justify-between gap-4 border-b border-line pb-3">
-                  <dt className="text-ink">CAR-T cell therapy, China</dt>
-                  <dd className="num font-display text-2xl text-celadon-deep">
-                    $100–150K
-                  </dd>
-                </div>
-                <div className="flex items-baseline justify-between gap-4">
-                  <dt className="text-muted">Same therapy, United States</dt>
-                  <dd className="num font-display text-2xl text-muted">
-                    $300–850K
-                  </dd>
-                </div>
-              </dl>
-              <p className="mt-5 text-[0.85rem] leading-relaxed text-faint">
-                List prices only — a written, itemized quote from the hospital
-                is the reliable number.{" "}
-                <Link className="link" href="/cost">
-                  How costs work
-                </Link>
-              </p>
+            </div>
+            <div className="border-l-2 border-line pl-4">
+              <p className="text-[0.82rem] text-faint">Same therapy, U.S.</p>
+              <p className="num font-display text-3xl text-muted">$300–850K</p>
             </div>
           </div>
         </div>
