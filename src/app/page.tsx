@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Consult } from "@/components/Consult";
-import { waLink } from "@/lib/site";
+import { site, waLink } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "MedicInChina — Advanced Medical Care in China",
+  description:
+    "MedicInChina helps international patients arrange advanced medical care in China — CAR-T, specialist treatment and check-ups, with transparent pricing.",
+  alternates: { canonical: `${site.domain}/` },
+};
 
 export default function Home() {
   return (

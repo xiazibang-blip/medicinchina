@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: `${h.name} (${h.nameZh})`,
     description: `${h.name} — ${h.tagline}. ${h.about.split(".")[0]}. Specialties: ${h.specialties.join(", ")}.`,
+    alternates: { canonical: `${site.domain}/hospitals/${h.slug}/` },
     openGraph: {
       title: `${h.name} — ${h.city}`,
       description: h.tagline,

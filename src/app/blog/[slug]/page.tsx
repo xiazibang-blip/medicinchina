@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: post.title,
     description: post.description,
+    alternates: { canonical: `${site.domain}/blog/${post.slug}/` },
     openGraph: {
       title: post.title,
       description: post.description,

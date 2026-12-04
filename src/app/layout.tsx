@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s · MedicInChina",
   },
   description:
-    "MedicInChina helps international patients arrange advanced medical care in China — CAR-T cell therapy, specialist treatment and health check-ups — with transparent pricing, English-speaking support and end-to-end coordination.",
+    "MedicInChina helps international patients arrange advanced medical care in China — CAR-T, specialist treatment and check-ups, with transparent pricing.",
   openGraph: {
     title: "MedicInChina — Advanced Medical Care in China",
     description:
