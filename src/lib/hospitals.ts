@@ -8,6 +8,10 @@ export type Hospital = {
   specialties: string[];
   international: string; // note about international services
   about: string;
+  established?: string;
+  accreditation?: string;
+  ranking?: string;
+  languages?: string;
 };
 
 export const hospitals: Hospital[] = [
@@ -21,7 +25,12 @@ export const hospitals: Hospital[] = [
     tagline: "China's most renowned general hospital",
     specialties: ["Internal medicine", "Endocrinology", "Rheumatology", "Oncology", "Surgery"],
     international: "Runs a dedicated international medical service with English-speaking staff.",
-    about: "Founded in 1921, PUMCH is widely regarded as China's leading general hospital, consistently at the top of the Fudan hospital rankings.",
+    about:
+      "Founded in 1921 by the Rockefeller Foundation, Peking Union Medical College Hospital (PUMCH) is China's most renowned general hospital. It ranks No. 1 in the Fudan hospital rankings and serves as a national reference center for complex and rare diseases. Key strengths include rheumatology, endocrinology, obstetrics and gynecology, general surgery and neurology.",
+    established: "1921",
+    accreditation: "Class A Tertiary (三级甲等)",
+    ranking: "No. 1 comprehensive, Fudan rankings",
+    languages: "English, Chinese",
   },
   {
     slug: "cancer-hospital-cams",
@@ -32,7 +41,12 @@ export const hospitals: Hospital[] = [
     tagline: "A national cancer center",
     specialties: ["Oncology", "Radiotherapy", "Surgical oncology", "Chemotherapy"],
     international: "One of China's largest cancer centers; treats international patients.",
-    about: "China's national cancer hospital, known for high volume and comprehensive cancer care across all major tumor types.",
+    about:
+      "Cancer Hospital, Chinese Academy of Medical Sciences, is China's national cancer hospital. It treats a very high volume of cases across all major tumor types and is a reference center for cancer diagnosis and treatment.",
+    established: "1958",
+    accreditation: "Class A Tertiary (三级甲等)",
+    ranking: "Top cancer center, Fudan rankings",
+    languages: "English, Chinese",
   },
   {
     slug: "peking-university-cancer-hospital",
@@ -65,7 +79,12 @@ export const hospitals: Hospital[] = [
     tagline: "China's leading cardiovascular center",
     specialties: ["Cardiology", "Cardiac surgery", "Heart bypass (CABG)", "Valve surgery", "Congenital heart disease"],
     international: "One of the world's highest-volume heart centers.",
-    about: "China's foremost cardiovascular hospital and one of the highest-volume heart centers in the world.",
+    about:
+      "Fuwai Hospital is China's foremost cardiovascular hospital and one of the highest-volume heart centers in the world. It performs a very large number of bypass, valve and complex cardiac procedures each year, and is the national reference for cardiovascular disease.",
+    established: "1956",
+    accreditation: "Class A Tertiary (三级甲等)",
+    ranking: "No. 1 cardiovascular, Fudan rankings",
+    languages: "English, Chinese",
   },
   {
     slug: "beijing-anzhen-hospital",
@@ -177,7 +196,12 @@ export const hospitals: Hospital[] = [
     tagline: "Strong in hematology and cellular therapy",
     specialties: ["Hematology", "Oncology", "Endocrinology", "Cardiology", "CAR-T cell therapy"],
     international: "A pioneer in CAR-T therapy; treats international patients.",
-    about: "One of Shanghai's most respected hospitals and a national leader in hematology and CAR-T therapy.",
+    about:
+      "Ruijin Hospital is one of Shanghai's most respected teaching hospitals and a national leader in hematology. It has been at the center of China's CAR-T therapy development, treating blood-cancer patients from multiple countries.",
+    established: "1907",
+    accreditation: "Class A Tertiary (三级甲等)",
+    ranking: "Top hematology, Fudan rankings",
+    languages: "English, Chinese",
   },
   {
     slug: "zhongshan-hospital",
@@ -245,7 +269,12 @@ export const hospitals: Hospital[] = [
     tagline: "A leading cancer center and trial site",
     specialties: ["Oncology", "Radiotherapy", "CAR-T cell therapy", "Clinical trials"],
     international: "One of China's largest cancer centers.",
-    about: "One of China's leading cancer hospitals, known for high volume, radiotherapy and clinical trials.",
+    about:
+      "Sun Yat-sen University Cancer Center is one of China's leading cancer hospitals, known for high case volume, radiotherapy and a large clinical-trial portfolio. It is a reference center for oncology in South China.",
+    established: "1964",
+    accreditation: "Class A Tertiary (三级甲等)",
+    ranking: "Top cancer center, Fudan rankings",
+    languages: "English, Chinese",
   },
   {
     slug: "first-affiliated-sun-yat-sen",
@@ -280,7 +309,12 @@ export const hospitals: Hospital[] = [
     tagline: "Among the highest patient volumes in the world",
     specialties: ["Orthopedics", "Oncology", "Respiratory medicine", "Surgery"],
     international: "Has an international medical center.",
-    about: "One of the largest hospitals in the world by patient volume, with deep experience across nearly every specialty.",
+    about:
+      "West China Hospital is one of the largest hospitals in the world by patient volume. Its scale means deep experience across nearly every specialty, with particular strength in orthopedics, oncology and complex surgery.",
+    established: "1892",
+    accreditation: "Class A Tertiary (三级甲等)",
+    ranking: "Top 3 comprehensive, Fudan rankings",
+    languages: "English, Chinese",
   },
   {
     slug: "boao-lecheng-pilot-zone",

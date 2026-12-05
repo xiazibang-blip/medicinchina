@@ -57,6 +57,39 @@ export default async function HospitalPage({
         </div>
       </section>
 
+      {(h.established || h.accreditation || h.ranking || h.languages) && (
+        <section className="border-b border-line bg-paper-2">
+          <div className="container-p max-w-3xl">
+            <dl className="grid gap-x-8 gap-y-4 py-6 sm:grid-cols-2 lg:grid-cols-4">
+              {h.established && (
+                <div>
+                  <dt className="text-[0.82rem] text-faint">Established</dt>
+                  <dd className="mt-1 font-medium text-ink">{h.established}</dd>
+                </div>
+              )}
+              {h.accreditation && (
+                <div>
+                  <dt className="text-[0.82rem] text-faint">Accreditation</dt>
+                  <dd className="mt-1 font-medium text-ink">{h.accreditation}</dd>
+                </div>
+              )}
+              {h.ranking && (
+                <div>
+                  <dt className="text-[0.82rem] text-faint">Ranking</dt>
+                  <dd className="mt-1 font-medium text-ink">{h.ranking}</dd>
+                </div>
+              )}
+              {h.languages && (
+                <div>
+                  <dt className="text-[0.82rem] text-faint">Languages</dt>
+                  <dd className="mt-1 font-medium text-ink">{h.languages}</dd>
+                </div>
+              )}
+            </dl>
+          </div>
+        </section>
+      )}
+
       <section className="section">
         <div className="container-p max-w-3xl">
           <div className="prose">
