@@ -19,14 +19,39 @@ export function ConsultWidget() {
   const [name, setName] = useState("");
   const [contact, setContact] = useState("");
   const [message, setMessage] = useState("");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
+    "idle",
+  );
 
-  function submit(e: FormEvent) {
+  async function submit(e: FormEvent) {
     e.preventDefault();
-    const subject = `Consultation request${name.trim() ? ` from ${name.trim()}` : ""}`;
-    const body = `Name: ${name}\nContact: ${contact}\n\n${message}`;
-    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
+    if (!site.formspree) {
+      const subject = `Consultation request${name.trim() ? ` from ${name.trim()}` : ""}`;
+      const body = `Name: ${name}\nContact: ${contact}\n\n${message}`;
+      window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
+        subject,
+      )}&body=${encodeURIComponent(body)}`;
+      return;
+    }
+    setStatus("sending");
+    try {
+      const res = await fetch(site.formspree, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          contact,
+          message,
+          page: typeof window !== "undefined" ? window.location.pathname : "",
+        }),
+      });
+      setStatus(res.ok ? "sent" : "error");
+    } catch {
+      setStatus("error");
+    }
   }
 
   return (
@@ -79,55 +104,87 @@ export function ConsultWidget() {
                 ✕
               </button>
             </div>
-            <p className="mt-2 text-[0.9rem] text-muted">
-              Tell us your diagnosis or what you are looking for. We reply within
-              one business day.
-            </p>
-            <form onSubmit={submit} className="mt-5 grid gap-4" noValidate>
-              <label className="grid gap-1.5 text-[0.88rem] font-medium text-ink">
-                Name
-                <input
-                  className={field}
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  placeholder="Your name"
-                  autoComplete="name"
-                />
-              </label>
-              <label className="grid gap-1.5 text-[0.88rem] font-medium text-ink">
-                WhatsApp or email
-                <input
-                  className={field}
-                  value={contact}
-                  onChange={(e) => setContact(e.target.value)}
-                  placeholder="How we reach you"
-                />
-              </label>
-              <label className="grid gap-1.5 text-[0.88rem] font-medium text-ink">
-                What are you looking for?
-                <textarea
-                  className={`${field} min-h-[7rem] resize-y`}
-                  value={message}
-                  onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Diagnosis, treatment, or a question."
-                />
-              </label>
-              <button type="submit" className="btn btn-primary w-full">
-                Send consultation request
-              </button>
-              <p className="text-center text-[0.8rem] text-faint">
-                Opens your email app with the request drafted — or{" "}
-                <a
-                  className="link"
-                  href={waLink("Hello MedicInChina — I'd like a consultation.")}
-                  target="_blank"
-                  rel="noopener noreferrer"
+
+            {status === "sent" ? (
+              <div className="mt-6 text-center">
+                <p className="text-lg font-medium text-ink">
+                  Thank you — your request has been sent.
+                </p>
+                <p className="mt-2 text-[0.95rem] text-muted">
+                  We reply within one business day.
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  className="btn btn-primary mt-6"
                 >
-                  chat on WhatsApp
-                </a>
-                .
-              </p>
-            </form>
+                  Close
+                </button>
+              </div>
+            ) : (
+              <>
+                <p className="mt-2 text-[0.9rem] text-muted">
+                  Tell us your diagnosis or what you are looking for. We reply
+                  within one business day.
+                </p>
+                <form onSubmit={submit} className="mt-5 grid gap-4" noValidate>
+                  <label className="grid gap-1.5 text-[0.88rem] font-medium text-ink">
+                    Name
+                    <input
+                      className={field}
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                      placeholder="Your name"
+                      autoComplete="name"
+                    />
+                  </label>
+                  <label className="grid gap-1.5 text-[0.88rem] font-medium text-ink">
+                    WhatsApp or email
+                    <input
+                      className={field}
+                      value={contact}
+                      onChange={(e) => setContact(e.target.value)}
+                      placeholder="How we reach you"
+                    />
+                  </label>
+                  <label className="grid gap-1.5 text-[0.88rem] font-medium text-ink">
+                    What are you looking for?
+                    <textarea
+                      className={`${field} min-h-[7rem] resize-y`}
+                      value={message}
+                      onChange={(e) => setMessage(e.target.value)}
+                      placeholder="Diagnosis, treatment, or a question."
+                    />
+                  </label>
+                  <button
+                    type="submit"
+                    disabled={status === "sending"}
+                    className="btn btn-primary w-full"
+                  >
+                    {status === "sending"
+                      ? "Sending…"
+                      : "Send consultation request"}
+                  </button>
+                  {status === "error" && (
+                    <p className="text-center text-[0.85rem] text-seal">
+                      Something went wrong. Please try again, or chat on
+                      WhatsApp below.
+                    </p>
+                  )}
+                  <p className="text-center text-[0.8rem] text-faint">
+                    or{" "}
+                    <a
+                      className="link"
+                      href={waLink("Hello MedicInChina — I'd like a consultation.")}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      chat on WhatsApp
+                    </a>
+                  </p>
+                </form>
+              </>
+            )}
           </div>
         </div>
       )}

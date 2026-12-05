@@ -11,20 +11,50 @@ export function ContactForm() {
   const [email, setEmail] = useState("");
   const [country, setCountry] = useState("");
   const [message, setMessage] = useState("");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
+    "idle",
+  );
 
-  function handleSubmit(e: FormEvent) {
+  async function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    const subject = `Enquiry from ${name.trim() || "a patient"}`;
-    const body = [
-      `Name: ${name}`,
-      `Email: ${email}`,
-      `Country: ${country}`,
-      "",
-      message,
-    ].join("\n");
-    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
+    const payload = { name, email, country, message };
+
+    if (!site.formspree) {
+      const subject = `Enquiry from ${name.trim() || "a patient"}`;
+      const body = `Name: ${name}\nEmail: ${email}\nCountry: ${country}\n\n${message}`;
+      window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
+        subject,
+      )}&body=${encodeURIComponent(body)}`;
+      return;
+    }
+
+    setStatus("sending");
+    try {
+      const res = await fetch(site.formspree, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(payload),
+      });
+      setStatus(res.ok ? "sent" : "error");
+    } catch {
+      setStatus("error");
+    }
+  }
+
+  if (status === "sent") {
+    return (
+      <div className="rounded-lg border border-line bg-surface p-6 text-center">
+        <p className="text-lg font-medium text-ink">
+          Thank you — your enquiry has been sent.
+        </p>
+        <p className="mt-2 text-[0.95rem] text-muted">
+          We reply within one business day.
+        </p>
+      </div>
+    );
   }
 
   return (
@@ -70,18 +100,24 @@ export function ContactForm() {
           placeholder="Diagnosis, treatment you are considering, or a question."
         />
       </label>
-      <button type="submit" className="btn btn-primary w-fit">
-        Send enquiry
+      <button
+        type="submit"
+        disabled={status === "sending"}
+        className="btn btn-primary w-fit"
+      >
+        {status === "sending" ? "Sending…" : "Send enquiry"}
       </button>
+      {status === "error" && (
+        <p className="text-[0.85rem] text-seal">
+          Something went wrong. Please try again, or message us on WhatsApp.
+        </p>
+      )}
       <p className="text-[0.85rem] leading-relaxed text-faint">
-        This opens your email app with the message drafted. Prefer chat?{" "}
-        <a
-          className="link"
-          href={`mailto:${site.email}`}
-        >
+        Prefer chat? Message us on WhatsApp or{" "}
+        <a className="link" href={`mailto:${site.email}`}>
           email directly
-        </a>{" "}
-        or message us on WhatsApp.
+        </a>
+        .
       </p>
     </form>
   );

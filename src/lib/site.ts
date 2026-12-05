@@ -11,6 +11,10 @@ export const site = {
   // Google Analytics 4 measurement ID
   gaId: "G-RS2HMZFML0",
 
+  // Formspree form endpoint (e.g. "https://formspree.io/f/xxxxxxx") — fill to
+  // enable direct form submission; empty = fall back to email draft.
+  formspree: "https://formspree.io/f/maejynba",
+
   // Contact
   whatsapp: "+86 178 0018 9850", // international format; waLink strips to digits
   email: "xiazibang@gmail.com",
