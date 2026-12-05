@@ -1,0 +1,51 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T5bd,<p>Bariatric (weight-loss) surgery is a growing reason patients consider China. The procedures are well established, and the cost is a fraction of Western private prices.</p>
+<h2>The main procedures</h2>
+<ul>
+<li><strong>Gastric sleeve</strong> — the most common; removes most of the stomach</li>
+<li><strong>Gastric bypass</strong> — restricts intake and absorption</li>
+<li><strong>Gastric band</strong> — less common today</li>
+</ul>
+<p>A specialist decides which is appropriate after reviewing your case.</p>
+<h2>What it costs</h2>
+<p>Bariatric surgery in China costs a fraction of Western prices. Some featured programs are quoted from around $8,000 including hospital fees — but always confirm what is included in writing. <a href="/cost/">See how costs work</a>.</p>
+<h2>Who it suits</h2>
+<p>Bariatric surgery is for people with significant excess weight, usually after other approaches have not worked, and when the health risks justify surgery. It is a serious operation, not a cosmetic shortcut — and we will say so if you are not a suitable candidate.</p>
+<h2>What to expect</h2>
+<ul>
+<li>A pre-operative assessment and workup</li>
+<li>Surgery and a hospital stay</li>
+<li>Long-term dietary follow-up, which we help you arrange</li>
+</ul>
+<h2>Next step</h2>
+<p>If you are considering weight-loss surgery, <a href="/contact/">start with a free conversation</a>. We will help you understand whether it is right for you — before any commitment.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Treatments"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"4 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Bariatric surgery in China: cost, safety and what to expect"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"Weight-loss surgery in China costs far less than in the West. What the procedures are, who they suit, and how to do it safely."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],"$Le"]}]]}]}]}],"$Lf"],null,"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"bariatric-surgery-china","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bariatric surgery in China: cost, safety and what to expect · MedicInChina"}],["$","meta","1",{"name":"description","content":"Weight-loss surgery in China costs far less than in the West. What the procedures are, who they suit, and how to do it safely."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/bariatric-surgery-china/"}],["$","meta","4",{"property":"og:title","content":"Bariatric surgery in China: cost, safety and what to expect"}],["$","meta","5",{"property":"og:description","content":"Weight-loss surgery in China costs far less than in the West. What the procedures are, who they suit, and how to do it safely."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/bariatric-surgery-china/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-04"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Bariatric surgery in China: cost, safety and what to expect"}],["$","meta","11",{"name":"twitter:description","content":"Weight-loss surgery in China costs far less than in the West. What the procedures are, who they suit, and how to do it safely."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"Ew7Liohqk9r5v87pt2xRd"}
+1b:I[97367,["$3"],"OutletBoundary"]
+e:["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]
+f:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Bariatric surgery in China: cost, safety and what to expect\",\"description\":\"Weight-loss surgery in China costs far less than in the West. What the procedures are, who they suit, and how to do it safely.\",\"datePublished\":\"2026-12-04\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/bariatric-surgery-china\"}"}}]
+10:["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+8:300
+1c:null
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+11:"$undefined"

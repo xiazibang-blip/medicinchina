@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":[["$","h1",null,{"className":"text-4xl","children":"Privacy policy"}],["$","div",null,{"className":"prose mt-6","children":[["$","p",null,{"children":"We treat your information — especially medical information — as sensitive and handle it with care."}],["$","h2",null,{"children":"What we collect"}],["$","ul",null,{"children":[["$","li",null,{"children":"Contact details you provide (name, email, phone, country)."}],["$","li",null,{"children":"Information you share about your health and treatment, including medical records, when you choose to share them."}]]}],["$","h2",null,{"children":"How we use it"}],["$","ul",null,{"children":[["$","li",null,{"children":"To respond to your enquiry and assess whether we can help."}],["$","li",null,{"children":"To share with the hospitals and specialists you are being matched to — only with your knowledge."}]]}],["$","h2",null,{"children":"What we do not do"}],["$","ul",null,{"children":[["$","li",null,{"children":"We do not sell your information."}],["$","li",null,{"children":"We do not share your medical records with anyone outside the matching process you have asked for."}]]}],["$","h2",null,{"children":"Retention"}],["$","p",null,{"children":"We keep your information only as long as needed to serve your enquiry and any ongoing coordination, or as required by law."}],["$","h2",null,{"children":"Your rights"}],["$","p",null,{"children":"You may ask us to access, correct or delete the information we hold about you. If you are in the EU or UK, this includes your rights under GDPR. Contact us at the email below."}]]}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+9:[["children",{"s":"privacy","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"legal","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy policy · MedicInChina"}],["$","meta","1",{"name":"description","content":"How MedicInChina handles your personal and medical information."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"MedicInChina — Advanced Medical Care in China"}],["$","meta","4",{"property":"og:description","content":"A coordination service for international patients seeking advanced care in China: CAR-T, specialist treatment, check-ups. Transparent costs, English support, end-to-end coordination."}],["$","meta","5",{"property":"og:url","content":"https://medicinchina.com/"}],["$","meta","6",{"property":"og:site_name","content":"MedicInChina"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"MedicInChina — Advanced Medical Care in China"}],["$","meta","10",{"name":"twitter:description","content":"A coordination service for international patients seeking advanced care in China: CAR-T, specialist treatment, check-ups. Transparent costs, English support, end-to-end coordination."}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"Ew7Liohqk9r5v87pt2xRd"}
+e:null
+17:true
+8:300
+8:C
+16:0
+a:"$undefined"
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"
