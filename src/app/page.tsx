@@ -7,7 +7,14 @@ export const metadata: Metadata = {
   title: "MedicInChina — Advanced Medical Care in China",
   description:
     "MedicInChina helps international patients arrange advanced medical care in China — CAR-T, specialist treatment and check-ups, with transparent pricing.",
-  alternates: { canonical: `${site.domain}/` },
+  alternates: {
+    canonical: `${site.domain}/`,
+    languages: {
+      en: `${site.domain}/`,
+      ar: `${site.domain}/ar/`,
+      ru: `${site.domain}/ru/`,
+    },
+  },
 };
 
 export default function Home() {

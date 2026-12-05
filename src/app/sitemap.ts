@@ -8,6 +8,8 @@ export const dynamic = "force-static";
 
 const staticRoutes = [
   "",
+  "/ar",
+  "/ru",
   "/why-china",
   "/treatments",
   "/treatments/car-t",

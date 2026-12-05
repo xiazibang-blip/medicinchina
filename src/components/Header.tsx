@@ -34,7 +34,18 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden items-center gap-4 lg:flex">
+          <div className="flex items-center gap-3 border-r border-line pr-4">
+            <Link href="/" className="text-[0.85rem] font-medium text-celadon-deep">
+              EN
+            </Link>
+            <Link href="/ar/" className="text-[0.85rem] font-medium text-muted hover:text-celadon-deep">
+              عربي
+            </Link>
+            <Link href="/ru/" className="text-[0.85rem] font-medium text-muted hover:text-celadon-deep">
+              Рус
+            </Link>
+          </div>
           <a
             className="btn btn-primary"
             href={waLink("Hello MedicInChina — I'd like a free consultation.")}
