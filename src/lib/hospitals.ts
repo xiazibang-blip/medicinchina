@@ -69,6 +69,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Orthopedics", "Sports medicine", "Spine surgery", "Reproductive medicine"],
     international: "Renowned for joint replacement and sports medicine.",
     about: "Beijing's top center for orthopedics, sports medicine and spine surgery, with a strong reproductive medicine program.",
+    established: "1958",
+    ranking: "Top orthopedics/sports medicine, Fudan rankings",
   },
   {
     slug: "fuwai-hospital",
@@ -107,6 +109,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Neurosurgery", "Neurology", "Stroke", "Brain tumor", "Cerebrovascular disease"],
     international: "A national center for neurosurgery.",
     about: "China's premier center for neurology and neurosurgery, handling a very high volume of brain and cerebrovascular cases.",
+    established: "1956",
+    ranking: "Top neurology/neurosurgery, Fudan rankings",
   },
   {
     slug: "xuanwu-hospital",
@@ -129,6 +133,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Ophthalmology", "Otolaryngology (ENT)", "Eye surgery", "Head & neck surgery"],
     international: "Renowned for eye and ENT surgery.",
     about: "China's most famous hospital for ophthalmology and ear, nose and throat surgery.",
+    established: "1886",
+    ranking: "Top ophthalmology/ENT, Fudan rankings",
   },
   {
     slug: "beijing-jishuitan-hospital",
@@ -140,6 +146,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Orthopedics", "Trauma surgery", "Hand surgery", "Burn treatment"],
     international: "A national center for orthopedic trauma.",
     about: "Beijing's top hospital for orthopedics, trauma and burn treatment.",
+    established: "1956",
+    ranking: "Top orthopedics, Fudan rankings",
   },
   {
     slug: "beijing-childrens-hospital",
@@ -151,6 +159,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Pediatrics", "Pediatric surgery", "Pediatric oncology", "Neonatology"],
     international: "China's largest pediatric center.",
     about: "China's foremost children's hospital, treating the full range of pediatric conditions.",
+    established: "1942",
+    ranking: "Top pediatric, Fudan rankings",
   },
   {
     slug: "beijing-obstetrics-gynecology-hospital",
@@ -173,6 +183,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Internal medicine", "Surgery", "Oncology", "Cardiology"],
     international: "One of China's largest comprehensive hospitals.",
     about: "A massive comprehensive hospital known for high volume across nearly every specialty.",
+    established: "1953",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "beijing-hospital-of-tcm",
@@ -235,6 +247,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Gastroenterology", "Urology", "Rheumatology", "Hepatobiliary surgery"],
     international: "A large comprehensive teaching hospital.",
     about: "One of Shanghai's oldest and largest hospitals, strong in gastroenterology and urology.",
+    established: "1844",
+    ranking: "Top gastroenterology/urology, Fudan rankings",
   },
   {
     slug: "shanghai-ninth-hospital",
@@ -257,6 +271,10 @@ export const hospitals: Hospital[] = [
     specialties: ["General medicine", "Surgery", "Oncology", "Health check-ups"],
     international: "JCI-accredited with native English-speaking staff.",
     about: "A JCI-accredited private hospital designed around international patients with a Western-style environment.",
+    established: "2017",
+    accreditation: "JCI-accredited",
+    ranking: "Leading international private hospital",
+    languages: "English, Chinese",
   },
 
   // ============ Guangzhou / Shenzhen ============
