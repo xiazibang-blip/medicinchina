@@ -58,6 +58,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Oncology", "Gastrointestinal cancer", "Thoracic cancer", "Radiotherapy"],
     international: "A top cancer center; coordinates international patient care.",
     about: "A leading cancer hospital in Beijing with strength in gastrointestinal and thoracic oncology.",
+    established: "1976",
+    ranking: "Top cancer center, Fudan rankings",
   },
   {
     slug: "peking-university-third-hospital",
@@ -98,6 +100,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Cardiology", "Cardiac surgery", "Vascular surgery", "Congenital heart disease"],
     international: "Strong cardiac and vascular surgery program.",
     about: "A leading Beijing hospital for cardiology, cardiac surgery and vascular disease.",
+    established: "1984",
+    ranking: "Top cardiac, Fudan rankings",
   },
   {
     slug: "tiantan-hospital",
@@ -122,6 +126,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Neurology", "Neurosurgery", "Geriatrics", "Vascular surgery"],
     international: "A top center for neurology and interventional treatment.",
     about: "A leading Beijing hospital known for neurology, geriatric medicine and interventional neurosurgery.",
+    established: "1958",
+    ranking: "Top neurology, Fudan rankings",
   },
   {
     slug: "beijing-tongren-hospital",
@@ -225,6 +231,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Cardiology", "Hepatology", "Oncology"],
     international: "A top comprehensive hospital with an international department.",
     about: "A leading Shanghai hospital known for surgery, cardiology and liver disease.",
+    established: "1937",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "huashan-hospital",
@@ -236,6 +244,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Neurosurgery", "Dermatology", "Hand surgery", "Infectious disease"],
     international: "Renowned for neurosurgery and dermatology.",
     about: "A top Shanghai hospital famous for neurosurgery, hand surgery and dermatology.",
+    established: "1907",
+    ranking: "Top neurosurgery/dermatology, Fudan rankings",
   },
   {
     slug: "renji-hospital",
@@ -304,6 +314,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Internal medicine", "Surgery", "Transplantation", "Cardiology"],
     international: "A leading comprehensive hospital in southern China.",
     about: "One of South China's top comprehensive hospitals, strong in transplantation and surgery.",
+    established: "1910",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "nanfang-hospital",
@@ -355,6 +367,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Oncology", "Radiotherapy", "Breast cancer", "Thoracic cancer"],
     international: "One of China's top cancer centers.",
     about: "A leading Shanghai cancer hospital known for breast, thoracic and head-and-neck oncology.",
+    established: "1931",
+    ranking: "Top cancer center, Fudan rankings",
   },
   {
     slug: "shanghai-chest-hospital",
@@ -399,6 +413,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Liver transplantation", "Hepatobiliary surgery", "Infectious disease", "Surgery"],
     international: "World-renowned for liver transplantation.",
     about: "One of East China's top hospitals, internationally known for liver transplantation and hepatobiliary surgery.",
+    established: "1947",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "zhejiang-second-hospital",
@@ -421,6 +437,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Oncology", "Cardiology", "Transplantation"],
     international: "One of Central China's leading hospitals.",
     about: "A leading Wuhan hospital with comprehensive strength across major specialties.",
+    established: "1900",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "xijing-hospital",
@@ -432,6 +450,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Digestive medicine", "Plastic surgery", "Cardiology", "Surgery"],
     international: "Renowned for digestive medicine and plastic surgery.",
     about: "A leading Xi'an hospital famous for gastroenterology, hepatology and plastic surgery.",
+    established: "1950",
+    ranking: "Top digestive, Fudan rankings",
   },
   {
     slug: "jiangsu-province-hospital",
