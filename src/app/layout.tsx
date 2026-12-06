@@ -78,6 +78,11 @@ export default function RootLayout({
         <Footer />
         <ConsultWidget />
         <script
+          data-goatcounter="https://xiayu.goatcounter.com/count"
+          async
+          src="https://gc.zgo.at/count.js"
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
