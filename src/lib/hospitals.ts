@@ -178,6 +178,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Obstetrics", "Gynecology", "IVF & fertility", "High-risk pregnancy"],
     international: "A top center for obstetrics and reproductive medicine.",
     about: "Beijing's leading hospital for obstetrics, gynecology and assisted reproduction.",
+    established: "1959",
+    ranking: "Top OB/GYN, Fudan rankings",
   },
   {
     slug: "pla-general-hospital",
@@ -270,6 +272,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Plastic surgery", "Oral & maxillofacial surgery", "Dental", "Ophthalmology"],
     international: "Renowned for plastic and craniofacial surgery.",
     about: "A Shanghai hospital world-famous for plastic, reconstructive and oral-maxillofacial surgery.",
+    established: "1920",
+    ranking: "Top plastic/oral-maxillofacial, Fudan rankings",
   },
   {
     slug: "jiahui-international-hospital",
@@ -426,6 +430,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Cardiology", "Neurosurgery", "Emergency medicine"],
     international: "A leading comprehensive hospital in Zhejiang.",
     about: "A major Hangzhou teaching hospital with strength in surgery and emergency care.",
+    established: "1869",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "tongji-hospital-wuhan",
@@ -463,6 +469,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Cardiology", "Oncology", "Surgery", "Internal medicine"],
     international: "One of Jiangsu's top hospitals.",
     about: "A major Nanjing hospital with comprehensive strength across major specialties.",
+    established: "1936",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "tianjin-general-hospital",
@@ -595,6 +603,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Cardiology", "Oncology", "Surgery", "Internal medicine"],
     international: "One of South China's top hospitals.",
     about: "A leading Guangzhou hospital with comprehensive specialty coverage.",
+    established: "1946",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "wuhan-union-hospital",
@@ -606,6 +616,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Oncology", "Cardiology", "Internal medicine"],
     international: "One of Central China's leading hospitals.",
     about: "A major Wuhan hospital with comprehensive strength across specialties.",
+    established: "1866",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "first-affiliated-xian-jiaotong",
@@ -628,6 +640,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Cardiology", "Internal medicine", "Oncology"],
     international: "One of Shandong's top hospitals.",
     about: "A major Jinan teaching hospital with comprehensive specialty coverage.",
+    established: "1890",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "second-xiangya-hospital",
@@ -639,6 +653,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Psychiatry", "Surgery", "Cardiology", "Internal medicine"],
     international: "A top hospital in Hunan.",
     about: "A leading Changsha hospital known for psychiatry and comprehensive care.",
+    established: "1958",
+    ranking: "Top comprehensive, Fudan rankings",
   },
 ];
 
