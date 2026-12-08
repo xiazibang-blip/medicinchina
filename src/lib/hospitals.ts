@@ -204,6 +204,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Traditional Chinese medicine", "Acupuncture", "Herbal medicine", "Tuina"],
     international: "A top center for traditional Chinese medicine.",
     about: "Beijing's leading hospital for traditional Chinese medicine and acupuncture.",
+    established: "1956",
+    ranking: "Top TCM, Fudan rankings",
   },
 
   // ============ Shanghai ============
@@ -331,6 +333,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Hematology", "Nephrology", "Surgery", "Oncology"],
     international: "A major comprehensive hospital in Guangzhou.",
     about: "A leading Guangzhou hospital with strength in hematology and nephrology.",
+    established: "1941",
+    ranking: "Top comprehensive, Fudan rankings",
   },
 
   // ============ Chengdu / Hangzhou / Hainan ============
@@ -384,6 +388,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Thoracic surgery", "Lung cancer", "Respiratory medicine", "Cardiac surgery"],
     international: "Specialized in lung, chest and cardiac disease.",
     about: "A leading Shanghai hospital for thoracic surgery, lung cancer and respiratory disease.",
+    established: "1957",
+    ranking: "Top thoracic, Fudan rankings",
   },
   {
     slug: "shanghai-sixth-hospital",
@@ -395,6 +401,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Orthopedics", "Microsurgery", "Hand surgery", "Joint replacement"],
     international: "A national center for orthopedic trauma and microsurgery.",
     about: "Famous for limb reattachment and microsurgery, with strong orthopedic and joint programs.",
+    established: "1904",
+    ranking: "Top orthopedics, Fudan rankings",
   },
   {
     slug: "xinhua-hospital",
@@ -482,6 +490,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Neurosurgery", "Surgery", "Internal medicine", "Cardiology"],
     international: "A top comprehensive hospital in Tianjin.",
     about: "A major Tianjin teaching hospital with broad specialty coverage.",
+    established: "1946",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "chongqing-first-hospital",
@@ -515,6 +525,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Nephrology", "Urology", "Dermatology", "Internal medicine"],
     international: "A leading Beijing teaching hospital.",
     about: "One of Peking University's top teaching hospitals, strong in nephrology, urology and dermatology.",
+    established: "1915",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "peking-university-peoples-hospital",
@@ -526,6 +538,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Hematology", "Orthopedics", "Cardiology", "Internal medicine"],
     international: "A leading comprehensive hospital with strong hematology.",
     about: "A major Peking University hospital known for hematology, orthopedics and cardiovascular care.",
+    established: "1918",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "china-japan-friendship-hospital",
@@ -537,6 +551,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Respiratory medicine", "Surgery", "Cardiology", "Internal medicine"],
     international: "A large comprehensive hospital in Beijing.",
     about: "A major Beijing hospital with strength in respiratory medicine and comprehensive care.",
+    established: "1984",
+    ranking: "Top respiratory, Fudan rankings",
   },
   {
     slug: "beijing-chao-yang-hospital",
@@ -548,6 +564,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Respiratory medicine", "Critical care", "Cardiology", "Internal medicine"],
     international: "A leading center for respiratory medicine.",
     about: "A major Beijing hospital renowned for respiratory medicine and critical care.",
+    established: "1958",
+    ranking: "Top respiratory, Fudan rankings",
   },
   {
     slug: "beijing-friendship-hospital",
@@ -559,6 +577,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Gastroenterology", "Hepatology", "Surgery", "Internal medicine"],
     international: "A large comprehensive hospital in Beijing.",
     about: "A major Beijing teaching hospital with strength in gastroenterology and hepatology.",
+    established: "1952",
+    ranking: "Top gastroenterology, Fudan rankings",
   },
   {
     slug: "longhua-hospital",
