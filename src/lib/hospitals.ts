@@ -414,6 +414,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Pediatrics", "Surgery", "Cardiology", "Obstetrics"],
     international: "A large comprehensive teaching hospital.",
     about: "A major Shanghai teaching hospital with particular strength in pediatrics.",
+    established: "1958",
+    ranking: "Top pediatrics, Fudan rankings",
   },
   {
     slug: "zhejiang-first-hospital",
@@ -503,6 +505,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Cardiology", "Neurology", "Internal medicine"],
     international: "One of Southwest China's top hospitals.",
     about: "A leading Chongqing hospital with comprehensive specialty coverage.",
+    established: "1957",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "shenzhen-people-hospital",
@@ -514,6 +518,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Cardiology", "Oncology", "Internal medicine"],
     international: "A leading hospital in Shenzhen, near Hong Kong.",
     about: "Shenzhen's main public hospital, convenient for patients arriving via Hong Kong.",
+    established: "1946",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "peking-university-first-hospital",
@@ -590,6 +596,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Traditional Chinese medicine", "Acupuncture", "Herbal medicine", "Oncology (TCM)"],
     international: "One of China's leading TCM hospitals.",
     about: "A leading Shanghai hospital for traditional Chinese medicine and acupuncture.",
+    established: "1960",
+    ranking: "Top TCM, Fudan rankings",
   },
   {
     slug: "shanghai-childrens-medical-center",
@@ -601,6 +609,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Pediatrics", "Pediatric surgery", "Pediatric cardiology", "Congenital heart disease"],
     international: "A major children's medical center in Shanghai.",
     about: "One of Shanghai's leading pediatric hospitals, strong in congenital heart disease and pediatric surgery.",
+    established: "1998",
+    ranking: "Top pediatric, Fudan rankings",
   },
   {
     slug: "changhai-hospital",
@@ -612,6 +622,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Urology", "Gastroenterology", "Hepatobiliary surgery", "Surgery"],
     international: "A major Shanghai comprehensive hospital.",
     about: "A leading Shanghai hospital known for urology and digestive disease.",
+    established: "1949",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "guangdong-provincial-peoples-hospital",
@@ -649,6 +661,8 @@ export const hospitals: Hospital[] = [
     specialties: ["Surgery", "Cardiology", "Oncology", "Internal medicine"],
     international: "A top hospital in Northwest China.",
     about: "A leading Xi'an teaching hospital with broad specialty coverage.",
+    established: "1956",
+    ranking: "Top comprehensive, Fudan rankings",
   },
   {
     slug: "qilu-hospital",
