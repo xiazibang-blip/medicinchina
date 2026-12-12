@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":[["$","h1",null,{"className":"text-4xl","children":"Terms of service"}],["$","div",null,{"className":"prose mt-6","children":[["$","h2",null,{"children":"What we do"}],["$","p",null,{"children":"MedicInChina provides coordination and concierge services to help you arrange medical care in China: hospital and specialist matching, translation, visa and travel support, and in-country assistance. We are not a medical provider."}],["$","h2",null,{"children":"Fees and payment"}],["$","p",null,{"children":"Our coordination fee is agreed in writing before you commit. Hospital and other third-party fees are separate and payable directly to those providers. If we cannot secure your admission, our coordination fee is refunded according to the terms we confirm at the time."}],["$","h2",null,{"children":"No guarantees"}],["$","p",null,{"children":"We do not guarantee treatment outcomes, admission to any specific hospital, or the availability of any treatment. Hospitals make all clinical decisions."}],["$","h2",null,{"children":"Your responsibilities"}],["$","ul",null,{"children":[["$","li",null,{"children":"Provide accurate and complete medical information."}],["$","li",null,{"children":"Obtain and maintain valid travel documents and any required visas."}],["$","li",null,{"children":"Follow the medical advice of your treating physicians."}]]}],["$","h2",null,{"children":"Limitation of liability"}],["$","p",null,{"children":"To the extent permitted by law, MedicInChina is not liable for the acts or omissions of hospitals, physicians or other third-party providers, or for any medical outcome."}],["$","h2",null,{"children":"Governing law"}],["$","p",null,{"children":"These terms are governed by the laws of the jurisdiction in which the operator is established, as stated in our company information."}]]}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+9:[["children",{"s":"terms","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"legal","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms of service · MedicInChina"}],["$","meta","1",{"name":"description","content":"Terms of service for MedicInChina."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"MedicInChina — Advanced Medical Care in China"}],["$","meta","4",{"property":"og:description","content":"A coordination service for international patients seeking advanced care in China: CAR-T, specialist treatment, check-ups. Transparent costs, English support, end-to-end coordination."}],["$","meta","5",{"property":"og:url","content":"https://medicinchina.com/"}],["$","meta","6",{"property":"og:site_name","content":"MedicInChina"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"MedicInChina — Advanced Medical Care in China"}],["$","meta","10",{"name":"twitter:description","content":"A coordination service for international patients seeking advanced care in China: CAR-T, specialist treatment, check-ups. Transparent costs, English support, end-to-end coordination."}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"mjXBKe91W_V6QswxnPPRr"}
+e:null
+17:true
+8:300
+8:C
+16:0
+a:"$undefined"
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"

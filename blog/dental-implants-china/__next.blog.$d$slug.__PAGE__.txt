@@ -1,0 +1,53 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T639,<p>Dental care is one of the most popular reasons international patients combine treatment with travel. A dental implant in China costs <strong>$800–1,800</strong>, compared with <strong>$3,000–6,000</strong> in the United States — a meaningful saving for a procedure most insurance does not cover.</p>
+<h2>What the price includes</h2>
+<p>Always confirm in writing whether the quote covers:</p>
+<ul>
+<li>The implant (brand and model)</li>
+<li>The abutment and crown</li>
+<li>Any bone grafting if needed</li>
+<li>Follow-up visits</li>
+</ul>
+<p>A low headline price that omits the crown is a common trap. We get you a complete, itemized quote.</p>
+<h2>Where to go</h2>
+<p>China&#39;s large cities — Beijing, Shanghai, Shenzhen, Guangzhou — have high-quality dental hospitals and international clinics. Shenzhen, near Hong Kong, is a common choice for dental work because of its volume and experience with international patients.</p>
+<p>We shortlist clinics for your case — <a href="/hospitals/">see how we choose</a>.</p>
+<h2>What to consider</h2>
+<ul>
+<li>A dental implant is a multi-visit process — often two or more appointments weeks apart</li>
+<li>Plan for the total timeline, not a single visit</li>
+<li>If a complication arises after you return home, your local dentist must be able to help</li>
+</ul>
+<h2>Is it worth travelling for?</h2>
+<p>For a single implant, probably not — travel costs can eat the saving. For multiple implants or full-mouth work, the saving can be substantial. <a href="/contact/">Tell us what you need</a> and we will give you an honest read.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Cost"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"12 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Dental implants in China for foreigners: cost and what to know"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"Dental implants in China cost $800–1,800 versus $3,000–6,000 in the US. How to find a good clinic and avoid the pitfalls."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":["$Le","$Lf"]}]]}]}]}],"$L10"],null,"$L11"]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"dental-implants-china","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dental implants in China for foreigners: cost and what to know · MedicInChina"}],["$","meta","1",{"name":"description","content":"Dental implants in China cost $800–1,800 versus $3,000–6,000 in the US. How to find a good clinic and avoid the pitfalls."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/dental-implants-china/"}],["$","meta","4",{"property":"og:title","content":"Dental implants in China for foreigners: cost and what to know"}],["$","meta","5",{"property":"og:description","content":"Dental implants in China cost $800–1,800 versus $3,000–6,000 in the US. How to find a good clinic and avoid the pitfalls."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/dental-implants-china/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-12"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Dental implants in China for foreigners: cost and what to know"}],["$","meta","11",{"name":"twitter:description","content":"Dental implants in China cost $800–1,800 versus $3,000–6,000 in the US. How to find a good clinic and avoid the pitfalls."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$8"}},"a":"$@1a","u":"$@1b","b":"mjXBKe91W_V6QswxnPPRr"}
+1c:I[97367,["$3"],"OutletBoundary"]
+e:["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}]
+f:["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Dental implants in China for foreigners: cost and what to know\",\"description\":\"Dental implants in China cost $800–1,800 versus $3,000–6,000 in the US. How to find a good clinic and avoid the pitfalls.\",\"datePublished\":\"2026-12-12\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/dental-implants-china\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+8:300
+1d:null
+8:C
+1a:0
+a:"$undefined"
+6:"$undefined"
+19:"$undefined"
+12:"$undefined"

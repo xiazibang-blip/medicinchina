@@ -1,0 +1,49 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+15:"$Sreact.suspense"
+16:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T50c,<p>A second opinion is the lowest-commitment way to test whether treatment in China is worth considering — before you book a flight. You get a top specialist&#39;s view of your diagnosis and options, from home.</p>
+<h2>Why do it</h2>
+<ul>
+<li>Confirm your diagnosis and staging</li>
+<li>Learn whether a treatment available in China — CAR-T, a new drug, a trial — is relevant to you</li>
+<li>Decide whether travelling is worth it</li>
+</ul>
+<h2>How it works</h2>
+<ol>
+<li>You share your medical records</li>
+<li>We arrange translation</li>
+<li>A specialist in your exact condition reviews them</li>
+<li>You receive a written opinion, or a video consultation</li>
+</ol>
+<p>A written second opinion is typically $300–500; a video consultation is more. <a href="/cost/">See our fees</a>.</p>
+<h2>What it will and won&#39;t tell you</h2>
+<p>A second opinion gives you a specialist&#39;s view of your diagnosis and options. It does not guarantee a treatment, an outcome, or admission to any specific hospital — and we never suggest otherwise.</p>
+<h2>Next step</h2>
+<p>If you have a cancer diagnosis and want a second view from a top Chinese center, <a href="/contact/">start with a free conversation</a>. We will tell you honestly whether a second opinion is worth it for your case.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Cancer"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"5 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Getting a cancer second opinion from a Chinese specialist"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"A written or video second opinion from a top Chinese cancer specialist — what it costs, how it works, and when it's worth doing before you travel."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]]}]]}]}]}],"$Le"],null,"$Lf"]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"cancer-second-opinion-china","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Getting a cancer second opinion from a Chinese specialist · MedicInChina"}],["$","meta","1",{"name":"description","content":"A written or video second opinion from a top Chinese cancer specialist — what it costs, how it works, and when it's worth doing before you travel."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/cancer-second-opinion-china/"}],["$","meta","4",{"property":"og:title","content":"Getting a cancer second opinion from a Chinese specialist"}],["$","meta","5",{"property":"og:description","content":"A written or video second opinion from a top Chinese cancer specialist — what it costs, how it works, and when it's worth doing before you travel."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/cancer-second-opinion-china/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-05"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Getting a cancer second opinion from a Chinese specialist"}],["$","meta","11",{"name":"twitter:description","content":"A written or video second opinion from a top Chinese cancer specialist — what it costs, how it works, and when it's worth doing before you travel."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"mjXBKe91W_V6QswxnPPRr"}
+1a:I[97367,["$3"],"OutletBoundary"]
+e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Getting a cancer second opinion from a Chinese specialist\",\"description\":\"A written or video second opinion from a top Chinese cancer specialist — what it costs, how it works, and when it's worth doing before you travel.\",\"datePublished\":\"2026-12-05\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/cancer-second-opinion-china\"}"}}]
+f:["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+19:true
+8:300
+1b:null
+8:C
+18:0
+a:"$undefined"
+6:"$undefined"
+17:"$undefined"
+10:"$undefined"

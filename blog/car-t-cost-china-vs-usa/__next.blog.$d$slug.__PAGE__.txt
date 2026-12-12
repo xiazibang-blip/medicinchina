@@ -1,0 +1,84 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T95e,<p>If you are researching CAR-T cell therapy, the cost difference between China and the West is the number that usually stops people. This page breaks down the real figures, product by product, and explains what the list price does not cover.</p>
+<h2>The headline numbers</h2>
+<p>China&#39;s CAR-T list prices are roughly <strong>$140,000–180,000</strong>. Equivalent products in the United States carry list prices of <strong>$373,000–475,000</strong>.</p>
+<p>That is a difference of roughly 60–70% — and it does not account for the additional hospital and monitoring fees that are also lower in China.</p>
+<h2>Price by product</h2>
+<table>
+<thead>
+<tr>
+<th>Product (China)</th>
+<th>Target</th>
+<th>China list price</th>
+<th>US equivalent (list)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Axicabtagene (奕凯达)</td>
+<td>CD19</td>
+<td>~$166K</td>
+<td>$373K (Yescarta)</td>
+</tr>
+<tr>
+<td>Relmacabtagene (倍诺达)</td>
+<td>CD19</td>
+<td>~$179K</td>
+<td>$410K (Breyanzi)</td>
+</tr>
+<tr>
+<td>Equecabtagene (福可苏)</td>
+<td>BCMA</td>
+<td>~$161K</td>
+<td>$465K (Carvykti)</td>
+</tr>
+<tr>
+<td>Inaticabtagene (源瑞达)</td>
+<td>CD19</td>
+<td>~$138K</td>
+<td>—</td>
+</tr>
+</tbody></table>
+<p>Prices are list prices, not final bills, and change over time.</p>
+<h2>What the list price does not include</h2>
+<ul>
+<li>Hospital stay and monitoring (CAR-T requires close observation for side effects)</li>
+<li>Treatment for complications such as cytokine release syndrome (CRS)</li>
+<li>Tests, imaging and consultation fees</li>
+<li>Travel and accommodation</li>
+</ul>
+<p>Foreign patients generally self-pay. The reliable number is a written, itemized quote from the hospital — which we obtain for you before you commit.</p>
+<h2>Why China is cheaper</h2>
+<p>China has industrialized CAR-T manufacturing and runs among the largest number of CAR-T clinical trials in the world. Seven products are approved, competition has pushed prices down, and the underlying cost of hospital care is far lower than in the U.S.</p>
+<h2>Next step</h2>
+<p>Cost is only one part of the decision. Eligibility matters more: CAR-T is not right for every patient. <a href="/contact/">Start with a free conversation</a> and we will get a specialist to review your records and give you a written estimate.</p>
+<p>See our <a href="/cost/">full cost comparison</a> and the <a href="/treatments/car-t/">CAR-T guide</a>.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Cost"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"25 Nov 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"How much does CAR-T therapy cost in China? 2026 prices vs the US"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"CAR-T therapy in China costs roughly $140,000–180,000 versus $373,000–475,000 in the United States. Compare prices by product and understand what the list price does not include."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],"$Le","$Lf"],null,"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"car-t-cost-china-vs-usa","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"How much does CAR-T therapy cost in China? 2026 prices vs the US · MedicInChina"}],["$","meta","1",{"name":"description","content":"CAR-T therapy in China costs roughly $140,000–180,000 versus $373,000–475,000 in the United States. Compare prices by product and understand what the list price does not include."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/car-t-cost-china-vs-usa/"}],["$","meta","4",{"property":"og:title","content":"How much does CAR-T therapy cost in China? 2026 prices vs the US"}],["$","meta","5",{"property":"og:description","content":"CAR-T therapy in China costs roughly $140,000–180,000 versus $373,000–475,000 in the United States. Compare prices by product and understand what the list price does not include."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/car-t-cost-china-vs-usa/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-11-25"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"How much does CAR-T therapy cost in China? 2026 prices vs the US"}],["$","meta","11",{"name":"twitter:description","content":"CAR-T therapy in China costs roughly $140,000–180,000 versus $373,000–475,000 in the United States. Compare prices by product and understand what the list price does not include."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"mjXBKe91W_V6QswxnPPRr"}
+1b:I[97367,["$3"],"OutletBoundary"]
+e:["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]]}]]}]}]}]
+f:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How much does CAR-T therapy cost in China? 2026 prices vs the US\",\"description\":\"CAR-T therapy in China costs roughly $140,000–180,000 versus $373,000–475,000 in the United States. Compare prices by product and understand what the list price does not include.\",\"datePublished\":\"2026-11-25\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/car-t-cost-china-vs-usa\"}"}}]
+10:["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+8:300
+1c:null
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+11:"$undefined"

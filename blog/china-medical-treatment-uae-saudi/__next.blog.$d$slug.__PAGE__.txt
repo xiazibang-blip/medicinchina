@@ -1,0 +1,52 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T5ba,<p>Patients from the UAE, Saudi Arabia and the wider Gulf have access to excellent general healthcare at home — but advanced cell and gene therapy is a different story. For CAR-T and new oncology drugs, many Gulf patients travel abroad, and China has become a serious option at a fraction of the usual cost.</p>
+<h2>Why Gulf patients look to China</h2>
+<ul>
+<li><strong>Advanced therapies not available at home.</strong> CAR-T, cell therapy and new drugs at Hainan&#39;s Boao Lecheng zone. <a href="/treatments/car-t/">Learn about CAR-T</a> and <a href="/treatments/">Boao Lecheng</a>.</li>
+<li><strong>Cost transparency.</strong> Major procedures run 40–70% below Western prices — <a href="/cost/">see the comparison</a>.</li>
+<li><strong>Visa ease.</strong> The UAE, Saudi Arabia and Qatar are on China&#39;s visa-free list for short stays. <a href="/visa-travel/">Read the visa guide</a>.</li>
+</ul>
+<h2>What Gulf patients most often seek</h2>
+<ul>
+<li>CAR-T and advanced oncology</li>
+<li>New drugs at Boao Lecheng</li>
+<li>Executive health check-ups</li>
+</ul>
+<h2>Practical notes</h2>
+<ul>
+<li>We coordinate premium service: bilingual companion, transport and accommodation</li>
+<li>Treatment plans and quotes are provided in writing before you commit</li>
+<li>Plan follow-up with your doctor at home after you return</li>
+</ul>
+<h2>Next step</h2>
+<p>If you are considering treatment in China, <a href="/contact/">start with a free conversation</a>.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Guide"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"10 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Medical treatment in China for UAE and Saudi Arabian patients"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"Why patients from the UAE and Saudi Arabia travel to China for CAR-T, cell therapy and new cancer drugs — with the service standards expected."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],"$Le"]}]]}]}]}],"$Lf"],null,"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"china-medical-treatment-uae-saudi","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Medical treatment in China for UAE and Saudi Arabian patients · MedicInChina"}],["$","meta","1",{"name":"description","content":"Why patients from the UAE and Saudi Arabia travel to China for CAR-T, cell therapy and new cancer drugs — with the service standards expected."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/china-medical-treatment-uae-saudi/"}],["$","meta","4",{"property":"og:title","content":"Medical treatment in China for UAE and Saudi Arabian patients"}],["$","meta","5",{"property":"og:description","content":"Why patients from the UAE and Saudi Arabia travel to China for CAR-T, cell therapy and new cancer drugs — with the service standards expected."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/china-medical-treatment-uae-saudi/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-10"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Medical treatment in China for UAE and Saudi Arabian patients"}],["$","meta","11",{"name":"twitter:description","content":"Why patients from the UAE and Saudi Arabia travel to China for CAR-T, cell therapy and new cancer drugs — with the service standards expected."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"mjXBKe91W_V6QswxnPPRr"}
+1b:I[97367,["$3"],"OutletBoundary"]
+e:["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]
+f:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Medical treatment in China for UAE and Saudi Arabian patients\",\"description\":\"Why patients from the UAE and Saudi Arabia travel to China for CAR-T, cell therapy and new cancer drugs — with the service standards expected.\",\"datePublished\":\"2026-12-10\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/china-medical-treatment-uae-saudi\"}"}}]
+10:["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+8:300
+1c:null
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+11:"$undefined"
