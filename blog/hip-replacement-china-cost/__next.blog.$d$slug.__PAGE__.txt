@@ -1,0 +1,53 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T776,<p>A hip replacement is a life-changing operation — and one of the most common elective procedures international patients travel for. China offers it at high-volume orthopedic centers for a fraction of Western prices, with short wait times.</p>
+<h2>What a hip replacement costs in China</h2>
+<p>In China, a hip replacement runs roughly <strong>$5,500–10,000</strong>. In the United States, the same procedure typically costs <strong>$40,000–65,000</strong>. Thailand is around $12,000 and India around $9,000.</p>
+<p>The exact price depends on the implant, the surgical approach and the hospital. Always get a written, itemized quote — <a href="/cost/">see our cost comparison</a>.</p>
+<h2>Hospitals and quality</h2>
+<p>China&#39;s top comprehensive hospitals — including West China Hospital and Peking Union Medical College Hospital — perform joint replacements at very high volume. High volume matters: it correlates with fewer complications and smoother recovery.</p>
+<p>We match you to an orthopedic center based on your case and needs — <a href="/hospitals/">see how we choose hospitals</a>.</p>
+<h2>What the timeline looks like</h2>
+<ul>
+<li><strong>Pre-travel:</strong> records review and a written plan</li>
+<li><strong>In hospital:</strong> usually a few days to a week, including surgery and early recovery</li>
+<li><strong>Recovery:</strong> several weeks of rehabilitation, which we can arrange near the hospital</li>
+</ul>
+<h2>What to consider</h2>
+<ul>
+<li>The implant brand and type should be confirmed in writing</li>
+<li>Recovery takes weeks, not days — plan your visa and stay accordingly</li>
+<li>You will need follow-up and physiotherapy, in China and at home</li>
+</ul>
+<h2>Next step</h2>
+<p>If a hip replacement is on your list, <a href="/contact/">tell us about your case</a> and we will arrange a specialist review and a written quote before you commit to anything.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Cost"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"16 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Hip replacement in China: cost, hospitals and what to expect"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"Hip replacement in China costs $5,500–10,000 versus $40,000–65,000 in the US. Compare hospitals, implants and the recovery timeline."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],"$Le"]}],"$Lf"]}]}]}],"$L10"],null,"$L11"]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"hip-replacement-china-cost","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hip replacement in China: cost, hospitals and what to expect · MedicInChina"}],["$","meta","1",{"name":"description","content":"Hip replacement in China costs $5,500–10,000 versus $40,000–65,000 in the US. Compare hospitals, implants and the recovery timeline."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/hip-replacement-china-cost/"}],["$","meta","4",{"property":"og:title","content":"Hip replacement in China: cost, hospitals and what to expect"}],["$","meta","5",{"property":"og:description","content":"Hip replacement in China costs $5,500–10,000 versus $40,000–65,000 in the US. Compare hospitals, implants and the recovery timeline."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/hip-replacement-china-cost/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-16"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Hip replacement in China: cost, hospitals and what to expect"}],["$","meta","11",{"name":"twitter:description","content":"Hip replacement in China costs $5,500–10,000 versus $40,000–65,000 in the US. Compare hospitals, implants and the recovery timeline."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$8"}},"a":"$@1a","u":"$@1b","b":"gMUCyKZBdG8TZTfzv-jIf"}
+1c:I[97367,["$3"],"OutletBoundary"]
+e:["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]
+f:["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]]}]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Hip replacement in China: cost, hospitals and what to expect\",\"description\":\"Hip replacement in China costs $5,500–10,000 versus $40,000–65,000 in the US. Compare hospitals, implants and the recovery timeline.\",\"datePublished\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/hip-replacement-china-cost\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+8:300
+1d:null
+8:C
+1a:0
+a:"$undefined"
+6:"$undefined"
+19:"$undefined"
+12:"$undefined"
