@@ -1,0 +1,52 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T7c9,<p>If you have been told you need radiation, you may have also heard about proton therapy — and wondered whether the difference matters. This guide explains the two approaches plainly, and when proton therapy is worth pursuing.</p>
+<h2>The core difference</h2>
+<p>Both proton therapy and conventional (photon) radiation kill cancer cells by damaging their DNA. The difference is how the beam delivers its energy.</p>
+<ul>
+<li><strong>Conventional radiation</strong> passes through the body, depositing dose along the entire path — including healthy tissue beyond the tumour.</li>
+<li><strong>Proton therapy</strong> deposits most of its energy at a precise depth, stopping at the tumour and sparing tissue behind it.</li>
+</ul>
+<p>That precision is the whole point. It matters most when a tumour sits next to something you cannot afford to damage — the brain, spine, eyes, or in a child still growing.</p>
+<h2>When proton therapy matters</h2>
+<ul>
+<li>Tumours near critical structures</li>
+<li>Certain paediatric cancers</li>
+<li>Radioresistant tumours where a higher, more precise dose helps</li>
+</ul>
+<p>For many common cancers, conventional radiation is already excellent, and proton therapy adds little. A specialist must review your case to say which is appropriate.</p>
+<h2>Heavy-ion therapy</h2>
+<p>China is one of the few countries offering heavy-ion (carbon-ion) therapy, which delivers an even sharper dose than proton therapy. See the <a href="/treatments/">proton and heavy-ion guide</a>.</p>
+<h2>Cost in China</h2>
+<p>China operates a growing network of proton and heavy-ion centers at a fraction of Western prices. Exact cost depends on the center and number of fractions — always a written quote. <a href="/cost/">See how costs work</a>.</p>
+<h2>Next step</h2>
+<p>The right radiation approach is a medical decision, not a booking decision. <a href="/contact/">Send us your diagnosis</a> and we will arrange a specialist review and a written plan before you travel.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Treatments"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"23 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Proton therapy vs radiation therapy: which is right for you?"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"Proton therapy and conventional radiation both treat cancer, but they deliver dose differently. What the difference is, when proton matters, and what it costs in China."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":"$Le"}]}],"$Lf"],null,"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"proton-therapy-vs-radiation","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Proton therapy vs radiation therapy: which is right for you? · MedicInChina"}],["$","meta","1",{"name":"description","content":"Proton therapy and conventional radiation both treat cancer, but they deliver dose differently. What the difference is, when proton matters, and what it costs in China."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/proton-therapy-vs-radiation/"}],["$","meta","4",{"property":"og:title","content":"Proton therapy vs radiation therapy: which is right for you?"}],["$","meta","5",{"property":"og:description","content":"Proton therapy and conventional radiation both treat cancer, but they deliver dose differently. What the difference is, when proton matters, and what it costs in China."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/proton-therapy-vs-radiation/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-23"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Proton therapy vs radiation therapy: which is right for you?"}],["$","meta","11",{"name":"twitter:description","content":"Proton therapy and conventional radiation both treat cancer, but they deliver dose differently. What the difference is, when proton matters, and what it costs in China."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"Susv7UIxvQNOeuFjdTikW"}
+1b:I[97367,["$3"],"OutletBoundary"]
+e:["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]]}]]}]
+f:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Proton therapy vs radiation therapy: which is right for you?\",\"description\":\"Proton therapy and conventional radiation both treat cancer, but they deliver dose differently. What the difference is, when proton matters, and what it costs in China.\",\"datePublished\":\"2026-12-23\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/proton-therapy-vs-radiation\"}"}}]
+10:["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+8:300
+1c:null
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+11:"$undefined"

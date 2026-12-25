@@ -1,0 +1,54 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T79c,<p>A knee replacement is one of the most common joint surgeries international patients travel for. China offers it at high-volume orthopedic centers for roughly a third of the U.S. price, with short wait times.</p>
+<h2>What a knee replacement costs in China</h2>
+<p>A knee replacement in China runs about <strong>$10,400</strong>, compared with <strong>$30,000–50,000</strong> in the United States. Thailand is around $10,000 and India around $8,500.</p>
+<p>The final price depends on the implant, the surgical approach and the hospital — always get a written, itemized quote. <a href="/cost/">See how costs work</a>.</p>
+<h2>Hospitals and volume</h2>
+<p>China&#39;s top comprehensive hospitals — including West China Hospital and Peking Union Medical College Hospital — perform knee replacements at very high volume. High surgical volume matters for joint replacement: it correlates with better outcomes and fewer complications.</p>
+<p>We match you to an orthopedic center for your specific case. <a href="/hospitals/">See how we choose hospitals</a>.</p>
+<h2>The recovery timeline</h2>
+<ul>
+<li><strong>Days 1–5:</strong> surgery and early mobilization in hospital</li>
+<li><strong>Weeks 1–6:</strong> walking with support, physiotherapy</li>
+<li><strong>Weeks 6–12:</strong> most patients regain normal daily function</li>
+</ul>
+<p>Recovery is measured in weeks, not days — plan your visa and stay accordingly. The S2 visa allows up to 180 days for longer treatment. <a href="/visa-travel/">Read the visa guide</a>.</p>
+<h2>What to weigh up</h2>
+<ul>
+<li>Confirm the implant brand and model in writing</li>
+<li>Plan rehabilitation, in China and at home</li>
+<li>You will need follow-up with your local doctor after you return</li>
+</ul>
+<h2>Next step</h2>
+<p>If a knee replacement is on your list, <a href="/contact/">tell us about your case</a> and we will arrange a specialist review and a written quote before you commit.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Cost"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"17 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"Knee replacement in China: cost and recovery timeline"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"Knee replacement in China costs about $10,400 versus $30,000–50,000 in the US. Compare hospitals, implants and the recovery timeline for international patients."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":["$Le","$Lf"]}]}]}],"$L10"],null,"$L11"]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"knee-replacement-china","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Knee replacement in China: cost and recovery timeline · MedicInChina"}],["$","meta","1",{"name":"description","content":"Knee replacement in China costs about $10,400 versus $30,000–50,000 in the US. Compare hospitals, implants and the recovery timeline for international patients."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/knee-replacement-china/"}],["$","meta","4",{"property":"og:title","content":"Knee replacement in China: cost and recovery timeline"}],["$","meta","5",{"property":"og:description","content":"Knee replacement in China costs about $10,400 versus $30,000–50,000 in the US. Compare hospitals, implants and the recovery timeline for international patients."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/knee-replacement-china/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-17"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Knee replacement in China: cost and recovery timeline"}],["$","meta","11",{"name":"twitter:description","content":"Knee replacement in China costs about $10,400 versus $30,000–50,000 in the US. Compare hospitals, implants and the recovery timeline for international patients."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$8"}},"a":"$@1a","u":"$@1b","b":"Susv7UIxvQNOeuFjdTikW"}
+1c:I[97367,["$3"],"OutletBoundary"]
+e:["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}]
+f:["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]]}]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Knee replacement in China: cost and recovery timeline\",\"description\":\"Knee replacement in China costs about $10,400 versus $30,000–50,000 in the US. Compare hospitals, implants and the recovery timeline for international patients.\",\"datePublished\":\"2026-12-17\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/knee-replacement-china\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+8:300
+1d:null
+8:C
+1a:0
+a:"$undefined"
+6:"$undefined"
+19:"$undefined"
+12:"$undefined"
