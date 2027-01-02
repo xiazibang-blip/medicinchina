@@ -1,0 +1,53 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T62c,<p>Choosing a hospital in an unfamiliar country is one of the hardest parts of medical travel. Here is a practical framework for choosing the right hospital in China.</p>
+<h2>What to look for</h2>
+<ul>
+<li><strong>Ranking and reputation</strong> — China&#39;s Fudan hospital rankings rank hospitals by specialty each year</li>
+<li><strong>The right specialty</strong> — a hospital can be excellent overall but not for your specific condition</li>
+<li><strong>An international department</strong> — many top hospitals have departments with English-speaking staff</li>
+<li><strong>Case volume</strong> — high volume matters, especially for surgery</li>
+</ul>
+<h2>The questions to ask</h2>
+<ul>
+<li>Does the hospital have an international department?</li>
+<li>Who is the specialist who will treat your condition, and what is their experience?</li>
+<li>Can they provide a written, itemized cost estimate?</li>
+<li>What is the expected timeline for your treatment?</li>
+</ul>
+<h2>How we help</h2>
+<p>We shortlist hospitals for your specific diagnosis — not from a fixed list — and get you a written plan and quote before you commit. <a href="/how-it-works/">See how we work</a>.</p>
+<h2>A note on our approach</h2>
+<p>We do not push a hospital that does not fit your case. The right hospital depends on your diagnosis, not on which hospital is most famous. <a href="/best-hospitals/">See the best hospitals by specialty</a>.</p>
+<h2>Next step</h2>
+<p><a href="/contact/">Tell us your diagnosis</a> and we will recommend the right hospitals for your specific condition.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Guide"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"29 Dec 2026"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"How to choose a hospital in China: a practical guide"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"How to choose the right hospital in China for your condition — rankings, international departments, and the questions to ask."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":["$Le","$Lf"]}]]}]}]}],"$L10"],null,"$L11"]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"how-to-choose-hospital-china","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"How to choose a hospital in China: a practical guide · MedicInChina"}],["$","meta","1",{"name":"description","content":"How to choose the right hospital in China for your condition — rankings, international departments, and the questions to ask."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/how-to-choose-hospital-china/"}],["$","meta","4",{"property":"og:title","content":"How to choose a hospital in China: a practical guide"}],["$","meta","5",{"property":"og:description","content":"How to choose the right hospital in China for your condition — rankings, international departments, and the questions to ask."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/how-to-choose-hospital-china/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-29"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"How to choose a hospital in China: a practical guide"}],["$","meta","11",{"name":"twitter:description","content":"How to choose the right hospital in China for your condition — rankings, international departments, and the questions to ask."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$8"}},"a":"$@1a","u":"$@1b","b":"zNsJKBmh1z02ACC1XDkbO"}
+1c:I[97367,["$3"],"OutletBoundary"]
+e:["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}]
+f:["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to choose a hospital in China: a practical guide\",\"description\":\"How to choose the right hospital in China for your condition — rankings, international departments, and the questions to ask.\",\"datePublished\":\"2026-12-29\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/how-to-choose-hospital-china\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+8:300
+1d:null
+8:C
+1a:0
+a:"$undefined"
+6:"$undefined"
+19:"$undefined"
+12:"$undefined"

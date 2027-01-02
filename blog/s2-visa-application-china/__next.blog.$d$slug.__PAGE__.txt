@@ -1,0 +1,60 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/29p24eywx02c8.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T847,<p>If your treatment in China will run longer than a visa-free stay — surgery with a recovery period, or a multi-week course like CAR-T therapy — you will probably need the <strong>S2 visa</strong>. This guide explains exactly what it is and how to get it.</p>
+<h2>What the S2 visa is</h2>
+<p>The S2 visa is a short-term visa for private affairs, including medical treatment. It allows stays of up to <strong>180 days</strong>, and does <strong>not</strong> require a relative in China. This makes it the standard route for international patients whose treatment exceeds 30 days.</p>
+<h2>When you need it</h2>
+<ul>
+<li>Treatment longer than a visa-free stay (most nationalities get 30 days visa-free)</li>
+<li>Repeated visits for ongoing treatment</li>
+<li>When you are not eligible for a visa-free route</li>
+</ul>
+<p>For shorter stays, you may not need it — <a href="/visa-travel/">see the full visa options</a>.</p>
+<h2>What you need</h2>
+<ol>
+<li><strong>Passport</strong> valid for at least six months</li>
+<li><strong>Visa application form</strong></li>
+<li><strong>A hospital invitation letter</strong> — a letter from the hospital confirming they will treat you, which we help arrange</li>
+<li><strong>Supporting medical documents</strong> — your diagnosis and treatment plan</li>
+<li>A passport photo</li>
+</ol>
+<h2>The process</h2>
+<ol>
+<li>Confirm the hospital and get the invitation letter</li>
+<li>Complete the application form and gather documents</li>
+<li>Submit at a Chinese visa center or embassy</li>
+<li>Processing typically takes a few days to two weeks</li>
+</ol>
+<h2>How we help</h2>
+<p>We prepare the invitation letter and check your application before you submit it — part of our coordination. <a href="/how-it-works/">See how we work</a>.</p>
+<h2>An important note</h2>
+<p>Visa rules change. Always verify your specific case at <a target="_blank" rel="noopener noreferrer" href="https://en.nia.gov.cn">en.nia.gov.cn</a> or your nearest Chinese embassy before booking. <a href="/contact/">Ask us</a> and we will confirm the right route for your nationality and treatment length.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","article",null,{"children":[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"container-p max-w-3xl py-16 lg:py-20","children":[["$","$Lc",null,{"href":"/blog","className":"link text-[0.9rem] font-medium","children":"Library"}],["$","div",null,{"className":"mt-4 flex items-baseline justify-between gap-4","children":[["$","span",null,{"className":"text-[0.82rem] font-semibold text-celadon-deep","children":"Visa & travel"}],["$","span",null,{"className":"text-[0.82rem] text-faint","children":"1 Jan 2027"}]]}],["$","h1",null,{"className":"mt-3 text-3xl leading-tight sm:text-[2.75rem]","children":"S2 visa for medical treatment in China: the complete application guide"}],["$","p",null,{"className":"mt-4 text-[1.05rem] leading-relaxed text-muted","children":"How to apply for China's S2 visa for medical treatment: who needs it, what documents you need, how long it takes, and how a hospital invitation letter works."}]]}]}],["$","div",null,{"className":"section","children":["$","div",null,{"className":"container-p max-w-3xl","children":["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]]}],"$Le","$Lf"],null,"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"s2-visa-application-china","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"S2 visa for medical treatment in China: the complete application guide · MedicInChina"}],["$","meta","1",{"name":"description","content":"How to apply for China's S2 visa for medical treatment: who needs it, what documents you need, how long it takes, and how a hospital invitation letter works."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://medicinchina.com/blog/s2-visa-application-china/"}],["$","meta","4",{"property":"og:title","content":"S2 visa for medical treatment in China: the complete application guide"}],["$","meta","5",{"property":"og:description","content":"How to apply for China's S2 visa for medical treatment: who needs it, what documents you need, how long it takes, and how a hospital invitation letter works."}],["$","meta","6",{"property":"og:url","content":"https://medicinchina.com/blog/s2-visa-application-china/"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2027-01-01"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"S2 visa for medical treatment in China: the complete application guide"}],["$","meta","11",{"name":"twitter:description","content":"How to apply for China's S2 visa for medical treatment: who needs it, what documents you need, how long it takes, and how a hospital invitation letter works."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0baccavarp_cp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"zNsJKBmh1z02ACC1XDkbO"}
+1b:I[97367,["$3"],"OutletBoundary"]
+e:["$","section",null,{"className":"section bg-celadon-deep text-paper","children":["$","div",null,{"className":"container-p","children":["$","div",null,{"className":"grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl text-paper sm:text-4xl","children":"Get a free first consultation"}],["$","p",null,{"className":"mt-4 max-w-xl text-[1.02rem] leading-relaxed text-paper/75","children":"Tell us your diagnosis or what you are looking for. We'll explain whether China is the right choice for you, what it would cost, and the next step — with no obligation."}]]}],["$","div",null,{"className":"flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row","children":[["$","a",null,{"className":"btn btn-paper","href":"https://wa.me/8617800189850?text=Hello%20MedicInChina%20%E2%80%94%20I'd%20like%20a%20free%20consultation.","target":"_blank","rel":"noopener noreferrer","children":"Message on WhatsApp"}],["$","a",null,{"className":"btn btn-ghost border-paper/40 text-paper hover:border-paper hover:text-paper","href":"mailto:xiazibang@gmail.com","children":"Email us"}]]}]]}]}]}]
+f:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"S2 visa for medical treatment in China: the complete application guide\",\"description\":\"How to apply for China's S2 visa for medical treatment: who needs it, what documents you need, how long it takes, and how a hospital invitation letter works.\",\"datePublished\":\"2027-01-01\",\"author\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"MedicInChina\"},\"mainEntityOfPage\":\"https://medicinchina.com/blog/s2-visa-application-china\"}"}}]
+10:["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+8:300
+1c:null
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+11:"$undefined"
